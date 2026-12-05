@@ -23,7 +23,7 @@ SKI.initMountains = function (data, terrain) {
     const t = terrain[r.id];
     $("#msrc").textContent = t ? `Real terrain, ${(t.size_m / 1000).toFixed(1)} km across, ${t.min.toLocaleString("en-GB")} to ${t.max.toLocaleString("en-GB")} m. Heights stretched 1.5 times.` : "";
     $("#ticket").innerHTML = [
-      ["Per adult", r.cost.adult_text, "whole stay, plus flights"], ["Per child", r.cost.child_text, "with lessons, plus flights"], ["Flights, for 7", r.flights_total, "base fares, Basti extra"],
+      ["Per adult", r.cost.adult_text, "whole stay, plus flights"], ["Per child", r.cost.child_text, "with lessons, plus flights"], ["Flights, for 7", r.flights_total, "base fares, plus Basti from London"],
       ["Transfer", r.gateway.transfer_text, "from " + r.gateway.city], ["Kids' school", r.scores.kids_school + "/10", r.school.short], ["For the dads", r.scores.strong_skiers + "/10", r.stats.area_text], ["My verdict", r.scores.overall, "out of 10"]
     ].map(([l, v, n], i) => `<div><span class="cardh">${l}</span><span class="v${i === 6 ? " glow" : ""}">${esc(v)}</span><span class="n">${esc(n)}</span></div>`).join("");
     $("#pins").innerHTML = r.places.map((p, i) => `<button type="button" data-i="${i}"><span class="dot" style="background:var(${(KIND[p.kind] || KIND.centre)[0]})"></span>${esc(p.name)}</button>`).join("");
