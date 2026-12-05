@@ -1,13 +1,373 @@
 {
  "resorts": [
   {
-   "id": "avoriaz",
+   "id": "flaine",
    "rank": 1,
+   "name": "Flaine",
+   "country": "France",
+   "area": "Grand Massif",
+   "headline": "Two flats a minute from ski school, about £250 each. Fits the new brief best.",
+   "verdict": "Flaine suits the new brief well. Two neighbouring Flaine Forêt flats (one with a residence pool and hot tub) cost about €2,311 for all 8 for Fri 29 Jan to Tue 2 Feb, and both are about 60 to 70 m from the ESF Forêt meeting point and 300 m from ESI at the Bissac carpet. The beginner set-up is the best of the shortlist, with 4 free lifts and 3 magic carpets, and the transfer is the shortest and cheapest. The catches: the big pool residences only sell Saturday to Saturday that week, no single flat for 8 near the schools is free, and the village is brutalist and windy.",
+   "dates": "Fri 29 Jan → Tue 2 Feb (4 nights)",
+   "dates_why": "The Flaine Forêt flats near ski school show as bookable for Fri 29 to Tue 2 but not for a Thursday arrival, and Friday and Tuesday transfers avoid the Saturday traffic and price.",
+   "gateway": {
+    "iata": "GVA",
+    "city": "Geneva",
+    "transfer_text": "1h15–1h25",
+    "transfer_detail": "Private 8-seater £176 one way midweek, £274 on a Saturday (Alps2Alps 2026/27). Shared seats £50 to £65 midweek."
+   },
+   "flights_total": "≈ €800–1,000",
+   "flights": {
+    "malaga": [
+     {
+      "date": "Thu 28",
+      "text": "easyJet U2 1388 15:45 → 18:15 · €30"
+     },
+     {
+      "date": "Mon 1",
+      "text": "SWISS 11:25 → 13:55 · €120"
+     }
+    ],
+    "london": [
+     {
+      "date": "Thu 28",
+      "text": "LTN easyJet 08:00 → 10:45 · £66"
+     },
+     {
+      "date": "Thu 28",
+      "text": "STN Jet2 08:30 → 11:20 · £81"
+     },
+     {
+      "date": "Mon 1",
+      "text": "LGW easyJet 12:40 → 13:20 · £55"
+     },
+     {
+      "date": "Mon 1",
+      "text": "LTN easyJet 10:15 → 11:05 · £22"
+     }
+    ],
+    "note": "London lands mid-morning. The Málaga pair land 18:15 and, with a 1h15 to 1h25 transfer, reach Flaine about 20:00 to 20:30, so book a second private car or time one car for both. The 11:25 Málaga return means leaving Flaine about 08:00, so no skiing on the last day. These are the Thu/Mon fares; Fri/Tue fares are in the flights research."
+   },
+   "cost": {
+    "adult_text": "£700–950",
+    "child_text": "£650–950",
+    "note": "4 nights · 2 Airbnb flats in Flaine Forêt (€2,311 total, about £250–300 pp) · Grand Massif pass 3–4 days (adult £165–220, child £90–180) · Skiset hire (adult £99–112, child £54–80) · kids' share of a private €480–640 (£85–140) · transfer £45–90 pp · food £150–200 adult, £100–130 child"
+   },
+   "scores": {
+    "travel": 8,
+    "kids_school": 8,
+    "beginner": 9,
+    "strong_skiers": 8,
+    "snow": 9,
+    "accommodation": 6,
+    "value": 9,
+    "overall": 8.3
+   },
+   "score_notes": [
+    "Beginner: 4 free lifts, 3 magic carpets and 2 safe zones, and you can lap the whole area on blues (Flaine 2027 guide).",
+    "Kids' school: groups start Sunday, but Flaine Master Class charges €120 for 2 hours for up to 5 kids, any day.",
+    "Accommodation: no single flat for 8 near the schools is free for a Friday start, so it means 2 flats.",
+    "Value: about £250 pp for 4 nights' rooms, the cheapest lift pass and transfer of the shortlist.",
+    "Overall: 8.3 is my call. The seven scores average 8.1; I added a little because it is the only resort where apartments, a Friday start and a short walk to ski school all work together."
+   ],
+   "stats": {
+    "area_text": "265 km linked · 1,783 m vertical",
+    "items": [
+     {
+      "v": "1,600 m",
+      "n": "Forum (Forêt 1,700 m)"
+     },
+     {
+      "v": "~2,480 m",
+      "n": "top lift, Grandes Platières"
+     },
+     {
+      "v": "265 km",
+      "n": "Grand Massif pistes"
+     },
+     {
+      "v": "64",
+      "n": "Flaine runs, 24 lifts"
+     },
+     {
+      "v": "4",
+      "n": "free beginner lifts"
+     },
+     {
+      "v": "14 km",
+      "n": "Cascade run to Sixt"
+     }
+    ],
+    "split": {
+     "green": 12,
+     "blue": 43,
+     "red": 34,
+     "black": 11
+    },
+    "snow": "A north-facing bowl from 1,600 to 2,500 m, widely rated the most snow-sure of the Geneva resorts. No January average base was checked for this note.",
+    "crowds": "Low season with no French holiday clash (holidays start 6 Feb). Expect Geneva and Annecy day-trippers and a busier Grandes Platières on Saturday (estimate)."
+   },
+   "lift_pass": "Grand Massif 4-day adult €252 / child (8–14) €201.60, plus €2 card (2026/27, grand-massif.com). Under 8s €29 a day on multi-day passes. Flaine beginner pass child €24.40 a day, and 4 beginner lifts are free.",
+   "school": {
+    "name": "ESI Grand Massif",
+    "url": "https://www.esi-grandmassif.com",
+    "short": "Private for the kids, 300 m away",
+    "why": "It meets at the top of the covered Bissac magic carpet in Flaine Forêt, about a 6-minute walk from the flats, and teaches kids in English. For the lowest verified price, Flaine Master Class is the alternative.",
+    "format": "Groups run Sunday to Friday (max 9) and need 4 or more outside holidays, so for a Friday or Saturday start book a private for the 4 or 5 kids, 2 to 2.5 hours each morning, Sat to Tue.",
+    "price": "ESI privates from €65 an hour (2027 guide); price for 4 or 5 kids to confirm. Flaine Master Class verified at €60 an hour, €120 for 2 hours, for 1 to 5 people, so about €480 for 4 mornings.",
+    "rating": "4.9 Checkyeti (66 reviews)",
+    "quotes": [
+     {
+      "text": "Great experience, the kids got on well with our instructor Sebastian, who was punctual and courteous at all times.",
+      "source": "james, UK, Checkyeti, Mar 2026",
+      "url": "https://www.checkyeti.com/en/d/671/4400"
+     },
+     {
+      "text": "Kids loved the tuition",
+      "source": "Tom, family, UK, Checkyeti",
+      "url": "https://www.checkyeti.com/en/d/671/4400"
+     }
+    ]
+   },
+   "stays": [
+    {
+     "name": "Terrasses de Véret 2-bed duplex",
+     "type": "self-catered apartment",
+     "tier": "value",
+     "url": "https://www.airbnb.co.uk/rooms/610141017786920611",
+     "price": "€921 total for Fri 29 to Tue 2, 6 guests (about £100 pp if shared by 8 with the next flat)",
+     "availability": "Verified: shown as bookable Fri 29 → Tue 2 and Fri 29 → Mon 1 on Airbnb (5 Dec). Not shown for Thu 28",
+     "ski_in": "ESF Forêt meet ~60 m (1 min), ESI Bissac ~300 m (6 min), Grand Vans chair ~125 m",
+     "facilities": "Sleeps 6, 2 bedrooms, terrace. Residence pool, jacuzzi and sauna",
+     "rating": "4.68 Airbnb (57)",
+     "quote": null,
+     "lat": 46.00699,
+     "lng": 6.69481
+    },
+    {
+     "name": "Cosy & renovated flat, Flaine Forêt",
+     "type": "self-catered apartment",
+     "tier": "value",
+     "url": "https://www.airbnb.co.uk/rooms/42070794",
+     "price": "€1,390 total for Fri 29 to Tue 2 (Airbnb, 6 guests). With Véret, €2,311 for all 8, about £250 pp",
+     "availability": "Verified: bookable Fri 29 → Tue 2 for up to 6 in search; titled 8 people, so confirm 4–5 guests with the host",
+     "ski_in": "Ground floor, steps from the slopes, ESF Forêt meet ~70 m (pin approximate)",
+     "facilities": "2 mezzanine bedrooms (no doors) plus beds in the living room, 2 bathrooms. No pool",
+     "rating": "4.9 Airbnb (41)",
+     "quote": null,
+     "lat": 46.00678,
+     "lng": 6.6935
+    },
+    {
+     "name": "Arbaron 3-room flat for 8",
+     "type": "self-catered apartment",
+     "tier": "value",
+     "url": "https://www.airbnb.co.uk/rooms/45488414",
+     "price": "€1,207 Fri 29 → Tue 2 (€151 pp), €1,238 Thu 28 → Mon 1, €986 Fri 29 → Mon 1. Linen and cleaning extra",
+     "availability": "Verified: the only single flat for 8 in Flaine bookable for our dates on Airbnb (5 Dec)",
+     "ski_in": "Le Hameau: about 1 km to ESF at Terrasses d'Hélios, 1.5 km to the Forêt schools. Shuttle back",
+     "facilities": "Sleeps 8 in 56 m², 2 bedrooms, 2 bathrooms. No pool",
+     "rating": "No reviews",
+     "quote": null,
+     "lat": 46.00808,
+     "lng": 6.67474
+    },
+    {
+     "name": "P&V Premium Terrasses d'Hélios",
+     "type": "self-catered apartment",
+     "tier": "mid",
+     "url": "https://www.pierreetvacances.com/gb-en/fp_FTL_self-catering-premium-residence-les-terrasses-d-helios",
+     "price": "Not sold for our dates. Sat 30 Jan → Sat 6 Feb from €2,016 for a 4-person flat (so about €4,000+ for two)",
+     "availability": "Verified: Saturday to Saturday only that week; no 8-person flat offered",
+     "ski_in": "Ski-in/ski-out. ESF meeting point inside the building",
+     "facilities": "Indoor heated pool, sauna, outdoor hot tub free (hot tub 16+). Linen, towels and final clean included",
+     "rating": "4.6/5 Google (803)",
+     "quote": {
+      "text": "Loads of space in the apartment",
+      "source": "Guest review on the P&V page"
+     },
+     "lat": 46.00895,
+     "lng": 6.67998
+    },
+    {
+     "name": "RockyPop Flaine Hotel & Spa",
+     "type": "hotel",
+     "tier": "mid",
+     "url": "https://www.rockypop.com/en/flaine",
+     "price": "Enquire. Only dated offer seen: from €158 per room per night for 2 (5 to 11 Dec 2026)",
+     "availability": "Enquire. Rooms and apartments for 1 to 10, no minimum stay stated",
+     "ski_in": "Flaine Forum, ESF Forum ~310 m, Grandes Platières ~420 m",
+     "facilities": "30°C pool, kids' pool, sauna, hammam (Nuxe spa), 3 restaurants",
+     "rating": "No score found",
+     "quote": null,
+     "lat": 46.00605,
+     "lng": 6.69173
+    }
+   ],
+   "reviews": [
+    {
+     "text": "quite simply the ugliest architecture in the Alps",
+     "source": "Visitor review, snow-forecast.com",
+     "url": "https://www.snow-forecast.com/resorts/Flaine/reviews"
+    },
+    {
+     "text": "not pretty but the natural scenery is amazing",
+     "source": "Visitor review, snow-forecast.com",
+     "url": "https://www.snow-forecast.com/resorts/Flaine/reviews"
+    },
+    {
+     "text": "a rare chance to get all the way around a ski area using only blue runs",
+     "source": "Family Adventure Project",
+     "url": "https://www.familyadventureproject.org/family-skiing-in-flaine-review/amp/"
+    },
+    {
+     "text": "is set up as a family resort and it does that really well",
+     "source": "OnTheSnow review",
+     "url": "https://www.onthesnow.co.uk/france/flaine/reviews"
+    },
+    {
+     "text": "Hot on the heels of ski lessons in the beginner zone, families pack out this duo-faceted eatery",
+     "source": "Yahoo Life UK on La Pente à Jules, Dec 2026",
+     "url": "https://uk.style.yahoo.com/best-restaurants-flaine-100000045.html"
+    }
+   ],
+   "downsides": [
+    "No single flat for 8 near the schools is free for a Friday start, so you book two flats.",
+    "Pierre & Vacances and Odalys pool residences sell Saturday to Saturday only that week.",
+    "Short stays often charge extra for linen and end-of-stay cleaning; check each listing.",
+    "Brutalist village with thin après; the open bowl is windy and the top gondola can stop on storm days (estimate).",
+    "Saturday brings day-trippers, the dearest transfers (£274 vs £176) and a pool that opens only at 15:00."
+   ],
+   "kids_fun": [
+    "Aquatic centre in the Forum: child €6, adult €15 (before 16:00), family of 4 €32; open about 10:00 to 20:00.",
+    "Three free sledging runs, one under the Dubuffet sculpture in the Forum.",
+    "Galaxy Bowling in Flaine Forêt (hours not confirmed).",
+    "Ice quads on a 700 m ice track from age 7."
+   ],
+   "day_plan": [
+    {
+     "day": "Fri",
+     "plan": "Land, private 8-seater to Flaine Forêt (about 1h20). Collect pre-booked Skiset hire, shop at Sherpa (open to 20:00), pool if there is time."
+    },
+    {
+     "day": "Sat",
+     "plan": "Kids: private 09:30 to 11:30 from Flaine Forêt. Adults: Grandes Platières and the Gers side early, before the day-trippers. Pool opens 15:00."
+    },
+    {
+     "day": "Sun",
+     "plan": "Kids: private, then the Bissac and Forêt greens with one adult. Adults: the 14 km Cascade to Sixt."
+    },
+    {
+     "day": "Mon",
+     "plan": "Kids: private, then all 8 ski the long blues together if ready. Evening bowling or sledging."
+    },
+    {
+     "day": "Tue",
+     "plan": "Short morning lesson or ski if the flight allows, then the transfer back to Geneva."
+    }
+   ],
+   "places": [
+    {
+     "name": "Flaine Forum",
+     "kind": "centre",
+     "lat": 46.00501,
+     "lng": 6.69466
+    },
+    {
+     "name": "ESI meet (Bissac top)",
+     "kind": "school",
+     "lat": 46.00538,
+     "lng": 6.69797
+    },
+    {
+     "name": "ESF Flaine Forêt",
+     "kind": "school",
+     "lat": 46.00723,
+     "lng": 6.69412
+    },
+    {
+     "name": "ESF Flaine Forum",
+     "kind": "school",
+     "lat": 46.0048,
+     "lng": 6.69537
+    },
+    {
+     "name": "Bissac magic carpet",
+     "kind": "beginner",
+     "lat": 46.00622,
+     "lng": 6.69649
+    },
+    {
+     "name": "Pré magic carpet",
+     "kind": "beginner",
+     "lat": 46.00357,
+     "lng": 6.69226
+    },
+    {
+     "name": "Grandes Platières",
+     "kind": "lift",
+     "lat": 46.00418,
+     "lng": 6.69648
+    },
+    {
+     "name": "Grand Vans chair",
+     "kind": "lift",
+     "lat": 46.00675,
+     "lng": 6.69639
+    },
+    {
+     "name": "Inclined lift 1 (top)",
+     "kind": "lift",
+     "lat": 46.00692,
+     "lng": 6.69354
+    },
+    {
+     "name": "Sherpa supermarket",
+     "kind": "food",
+     "lat": 46.00529,
+     "lng": 6.69431
+    },
+    {
+     "name": "Brasserie Les Cimes",
+     "kind": "food",
+     "lat": 46.00549,
+     "lng": 6.69351
+    },
+    {
+     "name": "Terrasses de Véret",
+     "kind": "stay",
+     "lat": 46.00699,
+     "lng": 6.69481
+    },
+    {
+     "name": "Cosy flat (approx)",
+     "kind": "stay",
+     "lat": 46.00678,
+     "lng": 6.6935
+    },
+    {
+     "name": "Terrasses d'Hélios",
+     "kind": "stay",
+     "lat": 46.00895,
+     "lng": 6.67998
+    },
+    {
+     "name": "RockyPop",
+     "kind": "stay",
+     "lat": 46.00605,
+     "lng": 6.69173
+    }
+   ],
+   "unverified": "whether the Cosy flat takes 4–5 guests at €1,390, ESI private price for 4–5 kids, ESF 2026/27 private rates and course start day, CGH Le Centaure and RockyPop prices for Fri 29 Jan, aquatic centre public hours, bowling and inclined-lift hours, wind-closure frequency, restaurant prices, piste split (one listing)"
+  },
+  {
+   "id": "avoriaz",
+   "rank": 2,
    "name": "Avoriaz",
    "country": "France",
    "area": "Portes du Soleil",
-   "headline": "Private catered chalet on the piste, ski school 60 m away, best snow.",
-   "verdict": "Avoriaz is the best all-round fit. Chalet Lauzes is private, catered and ski-in/ski-out, and the English-speaking Avoriaz Alpine school meets about 60 m from the door, so nobody walks far in boots. It has the best late-January snow record of the shortlist and gives the dads the whole Portes du Soleil from the door. The catches: the Málaga pair land late on Thursday, the Lauzes price for these dates is unpublished and the empty 8th bed may be charged, and there is a sauna but no hot tub. If Thursday fails, Fri 29 to Tue 2 works with Hôtel MiL8, which has two heated pools but no catering.",
+   "headline": "Private catered chalet on the piste, ski school 60 m away, best skiing for the dads.",
+   "verdict": "Avoriaz is still the best catered option, and with 8 people Chalet Lauzes is now exactly full. It is private, catered and ski-in/ski-out, the English-speaking Avoriaz Alpine school meets about 60 m from the door, and the dads get the whole Portes du Soleil. It drops to second because the cheaper apartment route does not work here: no flat for 8 can be booked from a Thursday or Friday, the residences only sell Saturday-to-Saturday weeks, and paying for 7 nights to use 4 saves only about £100 to £200 a head. So Avoriaz means the chalet, Thursday to Monday, at about £350 a head more than Flaine. The other catches: the Málaga pair land late on Thursday, the Lauzes price for these dates is unpublished, and there is a sauna but no hot tub.",
    "dates": "Thu 28 Jan → Mon 1 Feb (4 nights)",
    "gateway": {
     "iata": "GVA",
@@ -50,7 +410,7 @@
    "cost": {
     "adult_text": "£1,100–1,250",
     "child_text": "£1,300–1,450",
-    "note": "4 nights · Chalet Lauzes catered (~£740 pp, or ~£845 if the 8th bed is charged) · PdS 4-day pass · hire · kids' share of a 3h private each day Fri to Mon"
+    "note": "4 nights · Chalet Lauzes catered (~£740 pp, or ~£845 if the 8th bed is charged) · PdS 4-day pass · hire · kids' share of a 3h private each day Fri to Mon · Apartment route instead: about £1,000–1,100 per adult and £1,150–1,250 per child (two Atria-Crozats flats for a Saturday week, using 4 nights)."
    },
    "scores": {
     "travel": 7,
@@ -60,13 +420,14 @@
     "snow": 9,
     "accommodation": 9,
     "value": 6,
-    "overall": 8.4
+    "overall": 8.2
    },
    "score_notes": [
     "Snow: highest village of the shortlist at 1,800 m; January average base 116 cm (OnTheSnow).",
-    "Kids' school: kids' groups start Sunday or Monday, so a private for the 4 kids is needed.",
+    "Kids' school: kids' groups start Sunday or Monday, so a private for the kids is needed.",
     "Accommodation: private catered chalet, ski-in/ski-out, school meet 60 m away.",
-    "Value: kids pay the adult chalet price and the 8th bed may be charged."
+    "Value: kids pay the adult chalet price, and apartments only save about £100 to £200 a head.",
+    "Overall: 8.2, down from 8.4. Nothing about the resort changed; the brief did. Cost now matters more and a catered chalet matters less."
    ],
    "stats": {
     "area_text": "600 km linked · 59 local runs",
@@ -187,6 +548,48 @@
      },
      "lat": 46.18989,
      "lng": 6.77578
+    },
+    {
+     "name": "P&V Atria-Crozats (2 x 4-person flats)",
+     "type": "self-catered apartment",
+     "tier": "value",
+     "url": "https://www.pierreetvacances.com/gb-en/fp_AVF_self-catering-residence-atria-crozats",
+     "price": "€4,144 for 8 (2 x €2,072), Sat 30 Jan → Sat 6 Feb, about £450 pp",
+     "availability": "Verified: Saturday-to-Saturday 7 nights only; Thu 28 and Fri 29 Jan arrivals greyed out. Second free unit to confirm",
+     "ski_in": "Ski-in/ski-out · ~130 m (3-4 min) to Avoriaz Alpine meeting point · Proclou chair ~440 m",
+     "facilities": "1-bed flats with sofa bed, sheets included, sauna and hammam (charged), no pool. Aquariaz ~270 m",
+     "rating": "4.4 Google (892)",
+     "quote": null,
+     "lat": 46.1932,
+     "lng": 6.77615
+    },
+    {
+     "name": "P&V Capella (2 x 4-person flats)",
+     "type": "self-catered apartment",
+     "tier": "mid",
+     "url": "https://www.pierreetvacances.com/gb-en/fp_AVI_self-catering-residence-capella",
+     "price": "€4,600–5,110 for 8 (€2,300–2,555 per flat), Sat 30 Jan → Sat 6 Feb, about £500–555 pp",
+     "availability": "Verified: 26 to 29 Jan arrivals greyed out; Sat 30 Jan → Sat 6 Feb bookable. Only one 4-person type showed free, second unit to confirm",
+     "ski_in": "Ski-in/ski-out · ~330 m (6-8 min) to Avoriaz Alpine · ESF Village des Enfants ~110 m · Prodains Express top ~400 m",
+     "facilities": "New indoor pool (opened 10 Dec 2026), sheets and a bath towel each included. Aquariaz ~140 m",
+     "rating": "4.7 Google (32)",
+     "quote": null,
+     "lat": 46.1909,
+     "lng": 6.77593
+    },
+    {
+     "name": "Kouria KR0001 (one flat for 8)",
+     "type": "self-catered apartment",
+     "tier": "mid",
+     "url": "https://booking.avoriaz.com/apartments-and-chalets-rental-in-avoriaz.html",
+     "price": "€4,839 for 8, Sat 30 Jan → Tue 2 Feb (3 nights), about £525 pp; €5,991 Sun 31 → Thu 4 Feb",
+     "availability": "Verified: the only 8-person flat sold as a true short stay in the central booking; no Thu or Fri arrival",
+     "ski_in": "~390 m (8-10 min) to Avoriaz Alpine · Écoles beginner lifts ~375 m · Sherpa Falaise ~150 m",
+     "facilities": "3 bedrooms, 110 m², ski locker. Linen and cleaning terms not shown",
+     "rating": "No score found",
+     "quote": null,
+     "lat": 46.19119,
+     "lng": 6.77109
     }
    ],
    "reviews": [
@@ -223,8 +626,9 @@
    ],
    "downsides": [
     "The Málaga flight lands 18:15, so the pair reach the chalet about 21:00–21:30 and may need a private car.",
-    "Lauzes has no published price for Thu 28 Jan, and 7 people may be asked to pay for the 8th bed.",
-    "Kids' group lessons start Sunday or Monday, so you need a private for the 4 kids.",
+    "Apartments are not a cheaper way in: nothing for 8 starts on a Thursday or Friday, only Saturday-to-Saturday weeks (checked on the Avoriaz central booking and Pierre & Vacances).",
+    "Lauzes has no published price for Thu 28 Jan. It sleeps 8, so the group now fills it exactly.",
+    "Kids' group lessons start Sunday or Monday, so you need a private for the kids.",
     "Purpose-built, treeless village: ugly to some, and flat light on storm days.",
     "Lauzes has a sauna but no hot tub, and Aquariaz is closed on Saturdays.",
     "Saturday queues likely at the Prodains Express and the Swiss links (estimate)."
@@ -347,14 +751,44 @@
      "kind": "stay",
      "lat": 46.18989,
      "lng": 6.77578
+    },
+    {
+     "name": "Atria-Crozats",
+     "kind": "stay",
+     "lat": 46.1932,
+     "lng": 6.77615
+    },
+    {
+     "name": "Capella",
+     "kind": "stay",
+     "lat": 46.1909,
+     "lng": 6.77593
+    },
+    {
+     "name": "Kouria",
+     "kind": "stay",
+     "lat": 46.19119,
+     "lng": 6.77109
+    },
+    {
+     "name": "Sherpa Centre",
+     "kind": "food",
+     "lat": 46.19068,
+     "lng": 6.77751
+    },
+    {
+     "name": "Carrefour Montagne",
+     "kind": "food",
+     "lat": 46.19139,
+     "lng": 6.77605
     }
    ],
-   "unverified": "Chalet Lauzes price for Thu 28 Jan (4 nights), whether the empty 8th bed is charged, whether a shared transfer meets the 18:15 Málaga arrival, Mon 1 Feb transfer times, Avoriaz Alpine price basis for 4 kids and same instructor Fri to Mon, MiL8 rates for Fri 29 → Tue 2 and kids' pool hours, Village des Enfants single-day English booking, ski hire prices",
-   "dates_why": "Avoriaz's catered short-break chalets only start on a Thursday. If Rich can't leave until Friday, Fri 29 Jan to Tue 2 Feb at Hôtel MiL8 (pools, no catering) works instead."
+   "unverified": "Chalet Lauzes price for Thu 28 Jan (4 nights), whether a shared transfer meets the 18:15 Málaga arrival, Mon 1 Feb transfer times, Avoriaz Alpine price basis for 4 kids and same instructor Fri to Mon, MiL8 rates for Fri 29 → Tue 2 and kids' pool hours, Village des Enfants single-day English booking, ski hire prices, whether two 4-person flats are free side by side at Atria-Crozats or Capella, whether a Friday arrival can be bought by phone",
+   "dates_why": "Avoriaz's catered short-break chalets only start on a Thursday, and apartments for 8 only start on a Saturday. If the group can't leave until Friday, Hôtel MiL8 (pools, no catering) works Fri 29 Jan to Tue 2 Feb."
   },
   {
    "id": "sestriere",
-   "rank": 2,
+   "rank": 3,
    "name": "Sestriere",
    "country": "Italy",
    "area": "Via Lattea (Milky Way)",
@@ -594,7 +1028,8 @@
     "No bus or shared shuttle from Turin. A private minibus costs £276–432 each way.",
     "Saturday crowds from Turin, 1970s apartment blocks and quiet evenings.",
     "No catered chalets for a short stay. Shackleton has 19 rooms and its availability is unknown.",
-    "Lift passes are already on mid/high-season prices from 23 Jan, and the under-16 pass is barely cheaper than the adult one."
+    "Lift passes are already on mid/high-season prices from 23 Jan, and the under-16 pass is barely cheaper than the adult one.",
+    "No short-stay apartment price was found for 8; the residences sell 7-night Saturday packages. The half-board hotel stays the pick."
    ],
    "kids_fun": [
     "Hotel pool afternoons at Shackleton.",
@@ -698,7 +1133,7 @@
   },
   {
    "id": "warth",
-   "rank": 3,
+   "rank": 4,
    "name": "Warth-Schröcken",
    "country": "Austria",
    "area": "Ski Arlberg (Vorarlberg)",
@@ -1010,7 +1445,7 @@
   },
   {
    "id": "les-gets",
-   "rank": 4,
+   "rank": 5,
    "name": "Les Gets",
    "country": "France",
    "area": "Portes du Soleil",
@@ -1201,6 +1636,34 @@
      "quote": null,
      "lat": null,
      "lng": null
+    },
+    {
+     "name": "Le Confidentiel",
+     "type": "self-catered apartment",
+     "tier": "mid",
+     "url": "https://booking.lesgets.com/apartment-4-rooms-le-confidentiel.html",
+     "price": "€3,300 for 8, Sat 30 Jan → Sat 6 Feb, about £360 pp",
+     "availability": "Verified: 0 flats for 8 on any Thu or Fri short stay; Saturday week bookable",
+     "ski_in": "Chavannes gondola 400 m (listing), ~240 m straight line · ESF 300 m · Mont Chéry 220 m",
+     "facilities": "3 bedrooms (one with 4 singles), 2 bathrooms, 74 m²; linen, towels and end clean included",
+     "rating": "5/5 (1 review)",
+     "quote": null,
+     "lat": 46.15904,
+     "lng": 6.66805
+    },
+    {
+     "name": "Chalune 60",
+     "type": "self-catered apartment",
+     "tier": "value",
+     "url": "https://booking.lesgets.com/apartment-chalune-60.html",
+     "price": "€2,100 for 8, Sat 30 Jan → Sat 6 Feb, about £230 pp",
+     "availability": "Verified: Saturday week only",
+     "ski_in": "Chavannes gondola 400 m (listing), ~290 m straight line · ESF 600 m",
+     "facilities": "2 doubles, bunk cabin, daybed, 2 bathrooms, 68 m²; linen and towels extra; end clean included except kitchen",
+     "rating": "5/5 (1 review)",
+     "quote": null,
+     "lat": 46.15622,
+     "lng": 6.66515
     }
    ],
    "reviews": [
@@ -1241,7 +1704,8 @@
     "The dads' best terrain is a lift or bus hop away, about 45 min each way to the main PdS circuits.",
     "The Málaga flight lands 18:15, after the land-by-16:00 guide for the shared transfer.",
     "Kids' groups start Sunday, so you need a private for the 4 kids.",
-    "Busy with Geneva day-trippers at weekends (estimate)."
+    "Busy with Geneva day-trippers at weekends (estimate).",
+    "Apartments for 8 only sell as Saturday-to-Saturday weeks here too; none starts on a Thursday or Friday."
    ],
    "kids_fun": [
     "Musée de la Musique Mécanique, the mechanical music museum.",
@@ -1330,6 +1794,18 @@
      "kind": "stay",
      "lat": 46.155,
      "lng": 6.66735
+    },
+    {
+     "name": "Le Confidentiel",
+     "kind": "stay",
+     "lat": 46.15904,
+     "lng": 6.66805
+    },
+    {
+     "name": "Chalune 60",
+     "kind": "stay",
+     "lat": 46.15622,
+     "lng": 6.66515
     }
    ],
    "unverified": "Ski School 360 rate for 4 kids together and its meeting point, whether Marjorie's shared transfer meets the 18:15 Málaga arrival, 2026/27 free-child lift offer, La Marmotte, Crychar and Alpina rates and kids' pool access, Chalet Justine dates and price, ski hire prices, Les Gets piste split",
@@ -1337,7 +1813,7 @@
   },
   {
    "id": "kitzbuhel",
-   "rank": 5,
+   "rank": 6,
    "name": "Kitzbühel",
    "country": "Austria",
    "area": "KitzSki (Hahnenkamm side)",
@@ -1642,7 +2118,7 @@
   },
   {
    "id": "borovets",
-   "rank": 6,
+   "rank": 7,
    "name": "Borovets",
    "country": "Bulgaria",
    "area": "Rila Mountains",
@@ -1986,9 +2462,9 @@
    "reason": "World-class and has a superb family hotel with a slide pool, but kids' beginner groups start only on Sunday or Monday, a private for four costs about €667 a day, and it is 2h12 from Memmingen. Warth gets you onto the same lift pass for less."
   },
   {
-   "name": "Flaine and Morzine",
+   "name": "Morzine",
    "where": "French Alps via Geneva",
-   "reason": "Flaine has good snow but no short-stay catered chalet; Morzine is low (1,000 m) and its chalets are a bus ride from the lifts. Avoriaz and Les Gets do the same jobs better."
+   "reason": "Low (1,000 m) and its chalets are a bus ride from the lifts. Avoriaz and Les Gets do the same job better. Flaine was on this list until 5 Dec, when a catered chalet stopped being a requirement; it is now ranked first."
   },
   {
    "name": "Pila, La Thuile, Cervinia",
@@ -2007,12 +2483,12 @@
   }
  ],
  "next_steps": [
-  "Agree the date pattern with Rich: Thu 28 → Mon 1 (catered chalet in Avoriaz or Les Gets), Fri 29 → Mon 1 (Sestriere, Borovets) or Fri 29 → Tue 2 (Warth, or a hotel in Avoriaz).",
-  "Confirm the ages and levels of the other two kids, and the 8-year-olds' birth dates (some resorts let children born after 31 Oct 2018 ski free).",
-  "Phone SkiWeekends for a sole-use quote on Chalet Lauzes, Avoriaz, Thu 28 Jan for 4 nights, 3 adults and 4 children; ask if the empty 8th bed is charged and whether the shared transfer meets the 18:15 Málaga arrival.",
-  "Ask Shackleton Mountain Resort (Sestriere) and the Warther Hof / Hotel Jägeralpe (Warth) for family-room availability and a half-board price on our dates.",
-  "Book the kids' lessons as soon as the resort is chosen: a shared private for four is the only option that starts on a Thursday or Friday almost everywhere (Warth runs English groups daily).",
-  "Book flights once the resort is fixed. Low-cost fares rise fast for 5 seats together; rent skis in resort to avoid about €90 each in carriage."
+  "Tell me about Basti: adult or child, and flying from Málaga or London. Flight totals on this page still cover the original seven.",
+  "Choose between the top two. Flaine: two flats, Fri 29 Jan to Tue 2 Feb, about £700 to £950 a head before flights. Avoriaz: catered Chalet Lauzes, Thu 28 Jan to Mon 1 Feb, about £1,100 to £1,250.",
+  "If Flaine: check the two Flaine Forêt flats are still free and that the second one takes 4 or 5 guests at the quoted price, then book both together. Email CGH Le Centaure as well; it has flats for 8 with a free pool but its booking site would not load.",
+  "If Avoriaz: phone SkiWeekends for a sole-use quote on Chalet Lauzes, Thu 28 Jan for 4 nights, for 8, and ask whether the shared transfer meets the 18:15 Málaga arrival.",
+  "Book the kids' private lessons as soon as the resort is chosen. In Flaine, Flaine Master Class takes up to 5 children for €120 per 2 hours, any day.",
+  "Book flights once the resort is fixed. Low-cost fares rise fast for a group; rent skis in resort to avoid about €90 each in carriage."
  ],
- "method": "Researched 4 to 5 Dec 2026 by nine research passes across flights, the French Alps, Italy, Austria, Switzerland, the Pyrenees, Eastern Europe and the Memmingen area, with a second verification pass on the front-runners. Flight times and fares come from the airlines' own timetable and fare data on 4 Dec 2026 (one adult, one way, no bags) and will move. Lift passes come from official 2026/27 price lists. Accommodation and lesson prices are marked as verified only where a booking engine or official price list showed them; everything else is an estimate, and no room is held. Review quotes are real and linked where the source allowed it."
+ "method": "Researched 4 to 5 Dec 2026 by nine research passes across flights, the French Alps, Italy, Austria, Switzerland, the Pyrenees, Eastern Europe and the Memmingen area, with a second verification pass on the front-runners. Flight times and fares come from the airlines' own timetable and fare data on 4 Dec 2026 (one adult, one way, no bags) and will move. Lift passes come from official 2026/27 price lists. Accommodation and lesson prices are marked as verified only where a booking engine or official price list showed them; everything else is an estimate, and no room is held. Review quotes are real and linked where the source allowed it. Updated 5 Dec 2026 after Rich's feedback: the group is now 8, a catered chalet and ski-in/ski-out are no longer required, and two more research passes checked Flaine in full and priced apartments in Avoriaz, Les Gets and Sestriere."
 }

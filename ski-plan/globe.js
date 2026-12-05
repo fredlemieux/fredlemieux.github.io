@@ -136,7 +136,7 @@ SKI.initGlobe = function (world, europe, flights, data) {
     info.innerHTML = `<div><div class="iata">${esc(g.iata)}</div><div class="city">${esc(g.city)}</div></div>
       <div class="leg"><span class="dot" style="background:var(--agp)"></span><div><span class="status ${g.agp}">${word[g.agp]}</span> from Málaga<small>${esc(g.agpText)}</small></div></div>
       <div class="leg"><span class="dot" style="background:var(--lon)"></span><div><span class="status ${g.lon}">${word[g.lon]}</span> from London<small>${esc(g.lonText)}</small></div></div>
-      <dl>${g.combo && g.combo !== "–" ? `<dt>Best days</dt><dd>${esc(g.combo)}</dd>` : ""}${g.total && g.total !== "–" ? `<dt>All 7</dt><dd class="mono">${esc(g.total)}</dd>` : ""}<dt>Verdict</dt><dd>${esc(g.verdict)}</dd>${g.serves ? `<dt>For</dt><dd>${esc(g.serves)}</dd>` : ""}</dl>
+      <dl>${g.combo && g.combo !== "–" ? `<dt>Best days</dt><dd>${esc(g.combo)}</dd>` : ""}${g.total && g.total !== "–" ? `<dt>For 7</dt><dd class="mono">${esc(g.total)}</dd>` : ""}<dt>Verdict</dt><dd>${esc(g.verdict)}</dd>${g.serves ? `<dt>For</dt><dd>${esc(g.serves)}</dd>` : ""}</dl>
       ${uses.map(r => `<button type="button" class="pill" data-r="${esc(r.id)}" style="justify-self:start">See ${esc(r.name)} (#${r.rank})</button>`).join("")}
       ${quick}`;
   }

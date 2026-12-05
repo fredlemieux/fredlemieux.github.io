@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Six Mountains, One Weekend</title>
+<title>Seven Mountains, One Weekend</title>
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap">
@@ -217,7 +217,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .vsum { font-size: 15px; margin: 12px 0 0; }
 
 /* ---------- mountains ---------- */
-.rail { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; margin-top: 26px; }
+.rail { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; margin-top: 26px; }
 .rail button { border: 1px solid var(--rule); background: var(--panel); border-radius: 14px; padding: 10px 12px; cursor: pointer; text-align: left; display: grid; gap: 2px; min-width: 0; }
 .rail button b { font-family: var(--display); font-weight: 900; font-size: 22px; text-transform: uppercase; line-height: 1; overflow-wrap: anywhere; }
 .rail button span { font-family: var(--mono); font-size: 11px; color: var(--muted); letter-spacing: .06em; }
@@ -295,7 +295,7 @@ footer p { max-width: 80ch; font-size: 13.5px; color: var(--muted); margin: 0 0 
 
 @media (max-width: 900px) {
   .globe-grid, .decide, .versus { grid-template-columns: minmax(0, 1fr); }
-  .rail { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rail { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 @media (max-width: 560px) {
   .band { padding-block: 52px; }
@@ -319,7 +319,7 @@ footer p { max-width: 80ch; font-size: 13.5px; color: var(--muted); margin: 0 0 
 <body>
 
 <div class="bar"><div class="wrap">
-  <b>Six Mountains</b>
+  <b>Seven Mountains</b>
   <nav aria-label="Sections">
     <a href="#answer">Short answer</a><a href="#flights">Flights</a><a href="#decide">Re-rank</a><a href="#versus">Head to head</a><a href="#mountains">The mountains</a><a href="#ruledout">Ruled out</a><a href="#next">Next steps</a>
   </nav>
@@ -329,14 +329,15 @@ footer p { max-width: 80ch; font-size: 13.5px; color: var(--muted); margin: 0 0 
   <canvas id="scene" aria-hidden="true"></canvas>
   <div class="wrap">
     <div class="eyebrow">Ski trip planner · Thu 28 Jan to Tue 2 Feb 2027</div>
-    <h1><span>Six mountains.</span><span class="glow">One weekend.</span></h1>
-    <p class="sub">Three dads who ski well. Four kids who are just getting going. One group flying from Málaga, the other from London, for three or four nights. This is every place that works, ranked.</p>
+    <h1><span>Seven mountains.</span><span class="glow">One weekend.</span></h1>
+    <p class="sub">Eight of us: dads who ski well and kids who are just getting going. One group flying from Málaga, the other from London, for three or four nights. This is every place that works, ranked.</p>
     <div class="chips">
       <span class="chip2"><span class="dot" style="background:var(--agp)"></span><b>Málaga</b> Fred + Ruby (8)</span>
       <span class="chip2"><span class="dot" style="background:var(--lon)"></span><b>London</b> Rich + Alexa (8), friend + 2 kids</span>
       <span class="chip2"><b>Direct</b> flights only</span>
       <span class="chip2"><b>No car</b> short, easy transfer</span>
-      <span class="chip2"><b>Ski-in</b> wanted, pool a bonus</span>
+      <span class="chip2"><b>Now 8</b> Basti is in</span>
+      <span class="chip2"><b>Apartment</b> is fine, short walk to ski school</span>
     </div>
     <div class="tally" id="tally"></div>
   </div>
@@ -345,12 +346,13 @@ footer p { max-width: 80ch; font-size: 13.5px; color: var(--muted); margin: 0 0 
 <section class="band" id="answer"><div class="wrap">
   <div class="eyebrow">The short answer</div>
   <h2>Top of the list</h2>
+  <p class="lede"><b>Updated 5 Dec after Rich's notes.</b> The group is now 8, a catered chalet is no longer needed, and a short walk to ski school is enough. That brings Flaine back in, and it goes straight to first. Apartments were also priced in Avoriaz, Les Gets and Sestriere: none can be booked for 8 from a Thursday or Friday, so those resorts keep their chalet and hotel picks. Prices for resorts 3 to 7 were worked out for seven people and have not been redone.</p>
   <div class="podium" id="podium"></div>
   <h3 style="margin-top:44px">First, pick the days. They decide the resort.</h3>
   <div class="days-grid">
-    <div class="day"><b>Thu 28 Jan → Mon 1 Feb</b><span>4 nights</span><p>Avoriaz catered chalet (#1) or Les Gets catered chalet (#4). The chalets only start on a Thursday.</p></div>
-    <div class="day"><b>Fri 29 Jan → Mon 1 Feb</b><span>3 nights</span><p>Sestriere (#2), Borovets (#6) or Kitzbühel (#5). Málaga's Turin and Sofia flights only go Friday out, Monday back.</p></div>
-    <div class="day"><b>Fri 29 Jan → Tue 2 Feb</b><span>4 nights</span><p>Warth-Schröcken (#3), Avoriaz at Hôtel MiL8 instead of the chalet (#1), or Kitzbühel (#5). Memmingen is cheapest Friday to Tuesday.</p></div>
+    <div class="day"><b>Thu 28 Jan → Mon 1 Feb</b><span>4 nights</span><p>Avoriaz catered chalet (#2) or Les Gets catered chalet (#5). The chalets only start on a Thursday. Flaine also has one flat for 8 on these days, 1 km from the ski schools.</p></div>
+    <div class="day"><b>Fri 29 Jan → Mon 1 Feb</b><span>3 nights</span><p>Sestriere (#3), Borovets (#7) or Kitzbühel (#6). Málaga's Turin and Sofia flights only go Friday out, Monday back.</p></div>
+    <div class="day"><b>Fri 29 Jan → Tue 2 Feb</b><span>4 nights</span><p>Flaine in two flats by the ski school (#1), Warth-Schröcken (#4), Avoriaz at Hôtel MiL8 instead of the chalet (#2), or Kitzbühel (#6).</p></div>
   </div>
 </div></section>
 
@@ -381,18 +383,18 @@ footer p { max-width: 80ch; font-size: 13.5px; color: var(--muted); margin: 0 0 
     <span><i style="border-color:var(--lon)"></i>From London</span>
     <span><i style="border-color:var(--agp);border-top-style:dotted"></i>Works with a catch (price or late arrival)</span>
     <span><span class="dot" style="background:var(--muted)"></span> No direct Málaga flight on these dates</span>
-    <span><span class="dot" style="background:var(--accent)"></span> One of the six resorts</span>
+    <span><span class="dot" style="background:var(--accent)"></span> One of the seven resorts</span>
   </div>
 
   <div class="board">
-    <div class="board-head"><h3>Departures: all 26 airports</h3><p class="note" style="margin:0">Direct flights Thu 28 or Fri 29 Jan out, Mon 1 or Tue 2 Feb back. Fares checked on airline data on 4 Dec 2026, one adult, one way, no bags. Totals are for all seven.</p></div>
+    <div class="board-head"><h3>Departures: all 26 airports</h3><p class="note" style="margin:0">Direct flights Thu 28 or Fri 29 Jan out, Mon 1 or Tue 2 Feb back. Fares checked on airline data on 4 Dec 2026, one adult, one way, no bags. Totals are for the original seven; Basti's fare is extra.</p></div>
     <div class="scroll"><table id="matrix"></table></div>
   </div>
 </div></section>
 
 <section class="band" id="decide"><div class="wrap">
   <div class="eyebrow">Make it yours</div>
-  <h2>Re-rank the <span class="glow">six</span></h2>
+  <h2>Re-rank the <span class="glow">seven</span></h2>
   <p class="lede">Each resort has seven scores out of 10. Choose your days and slide what matters most, and the order updates. The verdict figure is my own overall call, which also weighs things the seven scores miss, such as Warth's 2 hour transfer.</p>
   <div class="decide">
     <div class="ctl">

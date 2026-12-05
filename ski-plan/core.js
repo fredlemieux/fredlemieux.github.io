@@ -25,10 +25,10 @@ window.SKI = (function () {
 
   /* Which resorts were checked for which travel days */
   S.DAYS = [
-    { id: "any", label: "Show all six", sub: "any days" },
-    { id: "thu-mon", label: "Thu 28 Jan → Mon 1 Feb", sub: "4 nights", ok: { avoriaz: "Catered chalet", "les-gets": "Catered chalet" } },
-    { id: "fri-mon", label: "Fri 29 Jan → Mon 1 Feb", sub: "3 nights", ok: { sestriere: "", borovets: "", kitzbuhel: "" } },
-    { id: "fri-tue", label: "Fri 29 Jan → Tue 2 Feb", sub: "4 nights", ok: { warth: "", avoriaz: "At Hôtel MiL8 instead of the chalet", kitzbuhel: "" } }
+    { id: "any", label: "Show all seven", sub: "any days" },
+    { id: "thu-mon", label: "Thu 28 Jan → Mon 1 Feb", sub: "4 nights", ok: { avoriaz: "Catered chalet", "les-gets": "Catered chalet", flaine: "One flat for 8, 1 km from the ski schools" } },
+    { id: "fri-mon", label: "Fri 29 Jan → Mon 1 Feb", sub: "3 nights", ok: { sestriere: "", borovets: "", kitzbuhel: "", flaine: "One flat for 8, 1 km from the ski schools" } },
+    { id: "fri-tue", label: "Fri 29 Jan → Tue 2 Feb", sub: "4 nights", ok: { flaine: "Two flats a minute from ski school", warth: "", avoriaz: "At Hôtel MiL8 instead of the chalet", kitzbuhel: "" } }
   ];
   const OFF_WHY = {
     avoriaz: "The chalet starts on a Thursday. The hotel option was checked for Fri to Tue.",
@@ -132,7 +132,7 @@ window.SKI = (function () {
   }
 
   function initTally(data, flights) {
-    const weighed = data.resorts.length + 17; // the six, plus the 17 resorts named in "ruled out"
+    const weighed = data.resorts.length + 16; // the seven, plus the 16 resorts named in "ruled out"
     $("#tally").innerHTML = [[flights.gateways.length, "airports checked"], [weighed, "resorts weighed"], [data.resorts.length, "made the cut"]].map(([n, l]) => `<div><b>${n}</b><span>${l}</span></div>`).join("");
   }
 
@@ -160,7 +160,7 @@ window.SKI = (function () {
         <td class="mono">${S.esc(g.total)}</td>
         <td>${S.esc(g.verdict)}${g.serves ? `<span class="sub">For ${S.esc(g.serves)}</span>` : ""}</td>
       </tr>`).join("");
-    $("#matrix").innerHTML = `<thead><tr><th>Airport</th><th>From Málaga</th><th>From London</th><th>Best dates</th><th>Flights, all 7</th><th>Verdict</th></tr></thead><tbody>${rows}</tbody>`;
+    $("#matrix").innerHTML = `<thead><tr><th>Airport</th><th>From Málaga</th><th>From London</th><th>Best dates</th><th>Flights, for 7</th><th>Verdict</th></tr></thead><tbody>${rows}</tbody>`;
   }
 
   /* ---------- re-rank ---------- */
@@ -242,7 +242,7 @@ window.SKI = (function () {
         ${row("My verdict", ...sc("overall"))}
         ${row("Days", S.esc(a.dates), S.esc(b.dates))}
         ${row("Fly to", `${S.esc(a.gateway.city)}, then ${S.esc(a.gateway.transfer_text)}`, `${S.esc(b.gateway.city)}, then ${S.esc(b.gateway.transfer_text)}`)}
-        ${row("Flights, all 7", S.esc(a.flights_total), S.esc(b.flights_total))}
+        ${row("Flights, for 7", S.esc(a.flights_total), S.esc(b.flights_total))}
         ${row("Per adult", S.esc(a.cost.adult_text), S.esc(b.cost.adult_text))}
         ${row("Per child", S.esc(a.cost.child_text), S.esc(b.cost.child_text))}
         ${row("Kids' school", S.esc(a.school.short), S.esc(b.school.short))}
