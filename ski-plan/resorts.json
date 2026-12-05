@@ -1,0 +1,2018 @@
+{
+ "resorts": [
+  {
+   "id": "avoriaz",
+   "rank": 1,
+   "name": "Avoriaz",
+   "country": "France",
+   "area": "Portes du Soleil",
+   "headline": "Private catered chalet on the piste, ski school 60 m away, best snow.",
+   "verdict": "Avoriaz is the best all-round fit. Chalet Lauzes is private, catered and ski-in/ski-out, and the English-speaking Avoriaz Alpine school meets about 60 m from the door, so nobody walks far in boots. It has the best late-January snow record of the shortlist and gives the dads the whole Portes du Soleil from the door. The catches: the Málaga pair land late on Thursday, the Lauzes price for these dates is unpublished and the empty 8th bed may be charged, and there is a sauna but no hot tub. If Thursday fails, Fri 29 to Tue 2 works with Hôtel MiL8, which has two heated pools but no catering.",
+   "dates": "Thu 28 Jan → Mon 1 Feb (4 nights)",
+   "gateway": {
+    "iata": "GVA",
+    "city": "Geneva",
+    "transfer_text": "1h30–1h45",
+    "transfer_detail": "SkiWeekends shared Geneva transfer and snowcat to the chalet door included. Private 8-seater about £350–400 one way (Alps2Alps, peak season)."
+   },
+   "flights_total": "≈ €800–1,000",
+   "flights": {
+    "malaga": [
+     {
+      "date": "Thu 28",
+      "text": "easyJet U2 1388 15:45 → 18:15 · €30"
+     },
+     {
+      "date": "Mon 1",
+      "text": "SWISS 11:25 → 13:55 · €120"
+     }
+    ],
+    "london": [
+     {
+      "date": "Thu 28",
+      "text": "LTN easyJet 08:00 → 10:45 · £66"
+     },
+     {
+      "date": "Thu 28",
+      "text": "STN Jet2 08:30 → 11:20 · £81"
+     },
+     {
+      "date": "Mon 1",
+      "text": "LGW easyJet 12:40 → 13:20 · £55"
+     },
+     {
+      "date": "Mon 1",
+      "text": "LTN easyJet 10:15 → 11:05 · £22"
+     }
+    ],
+    "note": "London lands mid-morning and fits the shared transfer. The Málaga pair land 18:15 and reach the chalet about 21:00–21:30, close to Sno's 21:30 late-arrival supplement, so ask if a shared transfer meets that flight or book a private car (about €250–300). The 11:25 Málaga return means leaving Avoriaz about 07:30, so no Monday skiing."
+   },
+   "cost": {
+    "adult_text": "£1,100–1,250",
+    "child_text": "£1,300–1,450",
+    "note": "4 nights · Chalet Lauzes catered (~£740 pp, or ~£845 if the 8th bed is charged) · PdS 4-day pass · hire · kids' share of a 3h private each day Fri to Mon"
+   },
+   "scores": {
+    "travel": 7,
+    "kids_school": 7,
+    "beginner": 8,
+    "strong_skiers": 9,
+    "snow": 9,
+    "accommodation": 9,
+    "value": 6,
+    "overall": 8.4
+   },
+   "score_notes": [
+    "Snow: highest village of the shortlist at 1,800 m; January average base 116 cm (OnTheSnow).",
+    "Kids' school: kids' groups start Sunday or Monday, so a private for the 4 kids is needed.",
+    "Accommodation: private catered chalet, ski-in/ski-out, school meet 60 m away.",
+    "Value: kids pay the adult chalet price and the 8th bed may be charged."
+   ],
+   "stats": {
+    "area_text": "600 km linked · 59 local runs",
+    "items": [
+     {
+      "v": "1,800 m",
+      "n": "village altitude"
+     },
+     {
+      "v": "~2,466 m",
+      "n": "top lift (sources vary)"
+     },
+     {
+      "v": "600 km",
+      "n": "Portes du Soleil pistes"
+     },
+     {
+      "v": "59",
+      "n": "local runs, 35 lifts"
+     },
+     {
+      "v": "116 cm",
+      "n": "January average base"
+     },
+     {
+      "v": "125 cm",
+      "n": "January average snowfall"
+     }
+    ],
+    "split": {
+     "green": 14,
+     "blue": 56,
+     "red": 20,
+     "black": 10
+    },
+    "snow": "The most reliable snow of the shortlist: OnTheSnow's January average base is 116 cm at Avoriaz against 41 cm at Les Gets. Late January 2025 still brought a freeze-thaw cycle on the lower slopes.",
+    "crowds": "Low season with no French holiday clash (holidays start 6 Feb). Expect Saturday queues at the Prodains Express and the Mossettes and Chavanette links (estimate)."
+   },
+   "lift_pass": "Portes du Soleil 4-day adult €261 / child (5–16) €196 (2026/27 cash desk, avoriaz.com). Beginner pass €39/day for the kids' first days. Under 5s free. Buy online for lower prices.",
+   "school": {
+    "name": "Avoriaz Alpine Ski School",
+    "url": "https://www.avoriaz.com/en/fiche/avoriaz-alpine-ski-school",
+    "short": "Private for 4, 60 m away",
+    "why": "Its office, The Hut by La Folie Douce, is about 60 m from Chalet Lauzes. Its published private rate for 4 kids is cheaper than BASS (€480 for 3h).",
+    "format": "Private for the 4 kids, 3h each morning (09:15 to 12:15), Fri to Mon. Open daily 08:15 to 17:00, so any start day works. Max 6 per private. Taught in English or French.",
+    "price": "Verified 2026/27: 2h €199, 2.5h €249, 3h €299, plus €25 per extra person. About €374/day for 4 kids if the base covers one person (to confirm), about €1,500 for 4 days.",
+    "rating": "No public score found",
+    "quotes": [
+     {
+      "text": "…all progressed so much in 5 days",
+      "source": "School website testimonial (kids aged 6 to 12), Jan 2025",
+      "url": ""
+     }
+    ]
+   },
+   "stays": [
+    {
+     "name": "Chalet Lauzes",
+     "type": "catered chalet",
+     "tier": "mid",
+     "url": "https://www.skiweekends.com/accommodation/avoriaz/chalet-lauzes",
+     "price": "~£740 pp, 4 nights, catered (estimate from Sno's £632 for 3 nights). ~£845 pp if the 8th bed is charged",
+     "availability": "Thu 28 Jan 4-night stays run. Price is 'call for a quote' (SkiWeekends 02380 206971)",
+     "ski_in": "Ski-in/ski-out, piste 0 min. Avoriaz Alpine meet ~60 m",
+     "facilities": "Sole use, sleeps 8 in 4 bedrooms, sauna, boot warmers, wine with dinner, shared Geneva transfer and snowcat included. No hot tub",
+     "rating": "5-star SkiWeekends guest reviews (3 shown)",
+     "quote": {
+      "text": "Our host Mathilde was incredible.",
+      "source": "Eoin, SkiWeekends review, Feb 2026"
+     },
+     "lat": 46.19319,
+     "lng": 6.77457
+    },
+    {
+     "name": "Hôtel MiL8",
+     "type": "hotel",
+     "tier": "splurge",
+     "url": "https://booking.avoriaz.com/hotel-mil8.html",
+     "price": "Estimate €300–500 per room per night B&B. 3 rooms for 4 nights about £3,150–5,200 before dinners",
+     "availability": "Enquire. The option for Fri 29 → Tue 2. No minimum stay stated, rates not shown",
+     "ski_in": "Ski-in/ski-out, direct access to the slopes",
+     "facilities": "Indoor heated pool, outdoor heated infinity pool, sauna, fitness, massage. Communicating rooms. About 400 m from Aquariaz",
+     "rating": "9.2 Booking, 9.0 Expedia (via search summary)",
+     "quote": null,
+     "lat": 46.192331,
+     "lng": 6.772708
+    },
+    {
+     "name": "P&V Premium L'Amara",
+     "type": "residence",
+     "tier": "mid",
+     "url": "https://pierreetvacances.com/gb-en/fp_AVP_self-catering-premium-residence-l-amara/reviews",
+     "price": "Self-catering. 2-night stays from €304 for a 4-person 1-bed (example date). January rates not checked",
+     "availability": "Enquire. 2-night stays are sold; winter minimum not stated",
+     "ski_in": "Ski-in/ski-out to the Proclou side",
+     "facilities": "Indoor heated pool, spa, kids' club. The cooking falls on the dads",
+     "rating": "4.4/5 Pierre & Vacances (2,119 reviews)",
+     "quote": {
+      "text": "Set your skis and you're on the slope.",
+      "source": "Adrian Ioan, Pierre & Vacances review"
+     },
+     "lat": 46.19319,
+     "lng": 6.76902
+    },
+    {
+     "name": "Hôtel des Dromonts & Spa",
+     "type": "hotel",
+     "tier": "splurge",
+     "url": "https://booking.avoriaz.com/hotel-des-dromonts.html",
+     "price": "Enquire. Estimate €350–600 per room per night",
+     "availability": "Enquire. Multipass included for 4+ nights all-inclusive",
+     "ski_in": "At the foot of the slopes",
+     "facilities": "Spa with sauna, hammam, outdoor Nordic bath and jacuzzi. No pool",
+     "rating": "8.4 Booking, 9.0 Wotif (via search summary)",
+     "quote": {
+      "text": "small spa is nice (although no pool)",
+      "source": "Guest review, via search summary"
+     },
+     "lat": 46.18989,
+     "lng": 6.77578
+    }
+   ],
+   "reviews": [
+    {
+     "text": "A perfect resort for all levels, with exceptional off-piste skiing and quick access to Switzerland.",
+     "source": "Anthony Thomas, OnTheSnow, Feb 2025",
+     "url": "https://www.onthesnow.co.uk/northern-alps/avoriaz/reviews"
+    },
+    {
+     "text": "Family-friendly resort, very welcoming staff.",
+     "source": "Maël Pittet, OnTheSnow, Nov 2025",
+     "url": "https://www.onthesnow.co.uk/northern-alps/avoriaz/reviews"
+    },
+    {
+     "text": "Avoriaz the skiing is stunning but it's a purpose built resort quite ugly.",
+     "source": "StillWantingADog, Mumsnet, Aug 2023",
+     "url": "https://www.mumsnet.com/talk/ski-snowboarding/4875698-avoriaz-or-les-gets-beginner"
+    },
+    {
+     "text": "Les Gets, Avoriaz will be bleak and colder in January.",
+     "source": "WeightloserIhope, Mumsnet",
+     "url": "https://www.mumsnet.com/talk/ski-snowboarding/4875698-avoriaz-or-les-gets-beginner"
+    },
+    {
+     "text": "It also has a swimming pool and the beginners area is lovely.",
+     "source": "Mumsnet parent",
+     "url": "https://www.mumsnet.com/talk/ski-snowboarding/2604271-Please-help-Avoriaz-or-Les-Gets-with-5-year-old"
+    },
+    {
+     "text": "the wider pass and the altitude at Avoriaz is the more useful insurance than Les Gets",
+     "source": "WeSki comparison guide",
+     "url": "https://www.weski.com/guides/ski-resort-comparisons/france-les-gets-or-morzine"
+    }
+   ],
+   "downsides": [
+    "The Málaga flight lands 18:15, so the pair reach the chalet about 21:00–21:30 and may need a private car.",
+    "Lauzes has no published price for Thu 28 Jan, and 7 people may be asked to pay for the 8th bed.",
+    "Kids' group lessons start Sunday or Monday, so you need a private for the 4 kids.",
+    "Purpose-built, treeless village: ugly to some, and flat light on storm days.",
+    "Lauzes has a sauna but no hot tub, and Aquariaz is closed on Saturdays.",
+    "Saturday queues likely at the Prodains Express and the Swiss links (estimate)."
+   ],
+   "kids_fun": [
+    "Aquariaz waterpark in the village: €8 child (3 to 11), €12 adult, Sun to Fri 14:30 to 19:30, closed Saturday.",
+    "Archery tag at the Village des Enfants from age 8 (€14).",
+    "Snowcat and horse-drawn sleigh rides around the car-free village.",
+    "Kids' 6pm high tea in the chalet, £30 per night per booking if pre-booked."
+   ],
+   "day_plan": [
+    {
+     "day": "Thu",
+     "plan": "London group lands mid-morning and takes the shared transfer. Collect hire, then Aquariaz (open 14:30 to 19:30) if energy allows. Chalet dinner. Málaga pair arrive about 21:00."
+    },
+    {
+     "day": "Fri",
+     "plan": "Kids: 09:15 to 12:15 private at The Hut, 60 m away, then Aquariaz or sledging. Dads: the big Swiss loop on the quietest day, Swiss Wall early, Champéry, back via Mossettes and the Lindarets before 15:30."
+    },
+    {
+     "day": "Sat",
+     "plan": "Kids: private in the morning, then the Écoles beginner lifts with one dad. Aquariaz is closed. Dads stay on the Avoriaz side to dodge the day-trippers: Hauts Forts blacks, Lindarets lunch."
+    },
+    {
+     "day": "Sun",
+     "plan": "Kids: private in the morning, then all 7 ski greens and blues together if the kids are ready. Dads: Châtel side or Mont Chéry in the morning. Aquariaz in the evening."
+    },
+    {
+     "day": "Mon",
+     "plan": "Pack and leave about 07:30 for the 11:25 Málaga flight. A short 2h private (from €199) only works with a later flight."
+    }
+   ],
+   "places": [
+    {
+     "name": "Avoriaz centre",
+     "kind": "centre",
+     "lat": 46.19254,
+     "lng": 6.77029
+    },
+    {
+     "name": "Avoriaz Alpine (Hut)",
+     "kind": "school",
+     "lat": 46.193733,
+     "lng": 6.774614
+    },
+    {
+     "name": "ESF Avoriaz",
+     "kind": "school",
+     "lat": 46.188066,
+     "lng": 6.774802
+    },
+    {
+     "name": "Evolution 2 office",
+     "kind": "school",
+     "lat": 46.18982,
+     "lng": 6.77754
+    },
+    {
+     "name": "Easy2Ride meet",
+     "kind": "school",
+     "lat": 46.19366,
+     "lng": 6.77384
+    },
+    {
+     "name": "Village des Enfants",
+     "kind": "beginner",
+     "lat": 46.190121,
+     "lng": 6.77676
+    },
+    {
+     "name": "Écoles beginner lifts",
+     "kind": "beginner",
+     "lat": 46.19452,
+     "lng": 6.77031
+    },
+    {
+     "name": "Prodains Express top",
+     "kind": "lift",
+     "lat": 46.1874,
+     "lng": 6.77481
+    },
+    {
+     "name": "Prodains Express base",
+     "kind": "lift",
+     "lat": 46.18893,
+     "lng": 6.75595
+    },
+    {
+     "name": "Proclou chair",
+     "kind": "lift",
+     "lat": 46.19646,
+     "lng": 6.77294
+    },
+    {
+     "name": "Le Yeti",
+     "kind": "food",
+     "lat": 46.19322,
+     "lng": 6.77359
+    },
+    {
+     "name": "Chalet Lauzes",
+     "kind": "stay",
+     "lat": 46.19319,
+     "lng": 6.77457
+    },
+    {
+     "name": "Hôtel MiL8",
+     "kind": "stay",
+     "lat": 46.192331,
+     "lng": 6.772708
+    },
+    {
+     "name": "L'Amara (approx)",
+     "kind": "stay",
+     "lat": 46.19319,
+     "lng": 6.76902
+    },
+    {
+     "name": "Dromonts (area)",
+     "kind": "stay",
+     "lat": 46.18989,
+     "lng": 6.77578
+    }
+   ],
+   "unverified": "Chalet Lauzes price for Thu 28 Jan (4 nights), whether the empty 8th bed is charged, whether a shared transfer meets the 18:15 Málaga arrival, Mon 1 Feb transfer times, Avoriaz Alpine price basis for 4 kids and same instructor Fri to Mon, MiL8 rates for Fri 29 → Tue 2 and kids' pool hours, Village des Enfants single-day English booking, ski hire prices",
+   "dates_why": "Avoriaz's catered short-break chalets only start on a Thursday. If Rich can't leave until Friday, Fri 29 Jan to Tue 2 Feb at Hôtel MiL8 (pools, no catering) works instead."
+  },
+  {
+   "id": "sestriere",
+   "rank": 2,
+   "name": "Sestriere",
+   "country": "Italy",
+   "area": "Via Lattea (Milky Way)",
+   "headline": "Huge linked area, village lessons every day and a pool hotel. Wind is the risk.",
+   "verdict": "Sestriere gives the dads the biggest ski area on the list, and the kids get a private lesson that starts in the village every day. The Turin flights line up well on Friday, so the kids can have an afternoon on snow on arrival. The catches are wind closures on the upper lifts and links, a costly private transfer, and a best-fit hotel with only 19 rooms that nobody has confirmed yet.",
+   "dates": "Fri 29 Jan → Mon 1 Feb (3 nights)",
+   "gateway": {
+    "iata": "TRN",
+    "city": "Turin",
+    "transfer_text": "1h30–1h45",
+    "transfer_detail": "No bus or shared shuttle. One 8-seat private minibus at 11:15: hoppa from £432 (8 seats) or £358 (7 seats); ski-lifts.com from £276 (snippet). About €95–145 per person return."
+   },
+   "flights_total": "≈ €370–1,060",
+   "flights": {
+    "malaga": [
+     {
+      "date": "Fri 29",
+      "text": "Ryanair FR5920 08:05 → 10:35 · €25"
+     },
+     {
+      "date": "Mon 1",
+      "text": "Ryanair FR5921 16:25 → 18:45 · €38"
+     }
+    ],
+    "london": [
+     {
+      "date": "Fri 29",
+      "text": "STN Ryanair FR464 06:40 → 09:40 · €26"
+     },
+     {
+      "date": "Fri 29",
+      "text": "LGW easyJet 08:10 → 11:10 · £47"
+     },
+     {
+      "date": "Mon 1",
+      "text": "LGW BA 19:45 → 20:35 · £115"
+     },
+     {
+      "date": "Mon 1",
+      "text": "STN Ryanair 22:25 → 23:25 · €23"
+     }
+    ],
+    "note": "Friday arrivals land at 09:40, 10:35 and 11:10, so one 11:15 transfer works and the kids get a Friday afternoon lesson. Book the evening flights home: a 12:30 transfer then leaves Monday morning for skiing. The 22:25 Stansted lands late for children; there is no Thursday or Tuesday flight from Málaga."
+   },
+   "cost": {
+    "adult_text": "£700–800",
+    "child_text": "£750–900",
+    "note": "3 nights half board at Shackleton split equally per head, 4-day pass, kit hire, transfer share; child includes 4 shared private lessons. Excludes flights. Estimate."
+   },
+   "scores": {
+    "travel": 8,
+    "kids_school": 8,
+    "beginner": 7,
+    "strong_skiers": 8,
+    "snow": 7,
+    "accommodation": 7,
+    "value": 7,
+    "overall": 7.9
+   },
+   "score_notes": [
+    "400 km linked area, with a full-day tour to Montgenèvre for the dads.",
+    "Olimpionica privates start in the village every day; the Borgata school meets 2 km away.",
+    "Dry, wind-prone and reliant on snowmaking, so snow stays at 7.",
+    "No catered chalets. Shackleton is the one central hotel with a verified pool."
+   ],
+   "stats": {
+    "area_text": "400 km linked · 1,251 m vertical",
+    "items": [
+     {
+      "v": "~2,035 m",
+      "n": "village altitude"
+     },
+     {
+      "v": "2,789 m",
+      "n": "top of linked area"
+     },
+     {
+      "v": "400 km",
+      "n": "Via Lattea pistes"
+     },
+     {
+      "v": "69",
+      "n": "lifts"
+     },
+     {
+      "v": "49 cm",
+      "n": "average January base (OnTheSnow)"
+     },
+     {
+      "v": "1h30–1h45",
+      "n": "transfer from Turin"
+     }
+    ],
+    "split": {
+     "green": 0,
+     "blue": 24,
+     "red": 55,
+     "black": 21
+    },
+    "snow": "A dry, wind-prone area that leans on snowmaking. Late January has been skiable on piste in each of the last four seasons, but powder days are luck.",
+    "crowds": "Turin weekenders make Saturday 10:30 to 13:00 the pinch; there is no Italian or UK school holiday on these dates."
+   },
+   "lift_pass": "4-day adult €226.50 / under-16 €214.50 (Via Lattea 2026/27 ticket office, mid/high season from 23 Jan, neveitalia). Children born 2019 or later pay €72. Online is slightly cheaper.",
+   "school": {
+    "name": "Scuola di Sci Olimpionica Sestriere",
+    "url": "https://www.checkyeti.com/en/d/1159/8156",
+    "short": "Private for 4, starts any day",
+    "why": "It meets at the old Cit-Roc cable-car hut in the village, a short walk from the hotels. The Borgata school picked in the first pass meets about 2 km away.",
+    "format": "Private for up to 6 children, 1 to 3 h, every day with 8 start times from 09:00 to 16:00. English, French, Italian and Spanish listed. Plan: Fri 14:30–16:30, then Sat, Sun and Mon mornings.",
+    "price": "From €55/h for one child (verified). Estimate €150–200 per 3-hour session for all four, about €600–750 in total (£520–650), or £130–170 per child. Get a written quote for 4 children.",
+    "rating": "4.9 CheckYeti (214 reviews)",
+    "quotes": [
+     {
+      "text": "We had lessons with Tomasso as a family of 6 from Age 4-42. Was a great week, lots of fun and great progression.",
+      "source": "CheckYeti review, UK, Apr 2026",
+      "url": "https://www.checkyeti.com/en/d/1159/8156"
+     },
+     {
+      "text": "The teacher was very nice and the kids had a great time.",
+      "source": "CheckYeti review (kids' group), UK, Apr 2026",
+      "url": "https://www.checkyeti.com/en/d/1159/8138"
+     }
+    ]
+   },
+   "stays": [
+    {
+     "name": "Shackleton Mountain Resort",
+     "type": "hotel",
+     "tier": "mid",
+     "url": "https://old.turismotorino.org/en/your-trip/accomodation/shackleton-mountain-resort-ghs",
+     "price": "≈ £2,000–2,600 for all 7, 3 nights half board (£290–370 pp). Estimate from 2024/25 published bands",
+     "availability": "Enquire direct: 19 rooms, availability unknown. Official site had an expired security certificate",
+     "ski_in": "Listed as ski-in/out; about 500 m straight line to the Cit-Roc school point",
+     "facilities": "Indoor pool, wellness centre, sauna/Turkish bath, gym, kids' play area and entertainment, babysitting. Occasional pool closures reported",
+     "rating": "8.7 Kayak (115)",
+     "quote": {
+      "text": "ideal for families",
+      "source": "Expedia guest, via search snippet"
+     },
+     "lat": 44.95816,
+     "lng": 6.87558
+    },
+    {
+     "name": "Grand Hotel Sestriere",
+     "type": "hotel",
+     "tier": "mid",
+     "url": "https://www.grandhotelsestriere.it/",
+     "price": "≈ £1,650–2,450 for all 7, 3 nights half board (£240–350 pp). Estimate from low-season bands",
+     "availability": "Enquire. Our nights fall in its published low season (6 Jan to 1 Feb)",
+     "ski_in": "Central; about 470 m straight line to the Cit-Roc school point",
+     "facilities": "No pool. Steam bath, Finnish sauna, hydromassage. Family suite available",
+     "rating": "8.6 ViaMichelin (139), 6.8 Hotels.com (snippets)",
+     "quote": null,
+     "lat": 44.95865,
+     "lng": 6.87653
+    },
+    {
+     "name": "Hotel Cristallo",
+     "type": "hotel",
+     "tier": "value",
+     "url": "https://uk.trip.com/hotels/sestriere-hotel-detail-3171886/hotel-cristallo",
+     "price": "Not verified",
+     "availability": "Enquire",
+     "ski_in": "About 145 m to the Cit-Roc school point; the closest bed to the school",
+     "facilities": "Half board offered, drinks extra. No pool found",
+     "rating": "8.4 Expedia (~94), 7.4 Trip.com (38) (snippets)",
+     "quote": {
+      "text": "tatty and tired",
+      "source": "Trip.com review, via search snippet"
+     },
+     "lat": 44.95716,
+     "lng": 6.88032
+    },
+    {
+     "name": "Hotel Principi di Piemonte",
+     "type": "hotel",
+     "tier": "splurge",
+     "url": "https://www.expedia.com/Sestriere-Hotels-Hotel-Principi-Di-Piemonte-Sestriere.h3908738.Hotel-Information",
+     "price": "Not verified. UK packages are 7 nights from Sun 31 Jan 2027",
+     "availability": "Enquire",
+     "ski_in": "Above the village, about 840 m from Cit-Roc. Garnel upper station about 400 m. Relies on the hotel shuttle",
+     "facilities": "Indoor pool, seasonal outdoor pool, free kids' club, free area shuttle (snippet)",
+     "rating": "8.4 Expedia, 7.7 icastelli (423) (snippets)",
+     "quote": null,
+     "lat": 44.95018,
+     "lng": 6.87426
+    },
+    {
+     "name": "Villaggio Olimpico / TH Sestriere",
+     "type": "residence",
+     "tier": "value",
+     "url": "https://turismotorino.org/en/decouvrir/ou-dormir/th-sestriere---villaggio-olimpico",
+     "price": "Priced by the week: two-room apartment €862–3,080 (£750–2,680)",
+     "availability": "Open 1 Jan to 10 Apr. Weekly pricing makes 3 nights awkward. Fallback only",
+     "ski_in": "About 190 m to the Garnel lower station; listed as ski-in/out",
+     "facilities": "Indoor pool, kids' club for a surcharge (snippet). Mixed recent reviews",
+     "rating": "",
+     "quote": null,
+     "lat": 44.95536,
+     "lng": 6.87387
+    }
+   ],
+   "reviews": [
+    {
+     "text": "an excellent beginner zone at the edge of the village",
+     "source": "Ski Club GB",
+     "url": "https://www.skiclub.co.uk/resort/sestriere/"
+    },
+    {
+     "text": "Village is a bit of an eyesore despite its convenience",
+     "source": "Ski Club GB",
+     "url": "https://www.skiclub.co.uk/resort/sestriere/"
+    },
+    {
+     "text": "Great fun for both families and singles.",
+     "source": "OnTheSnow review, Jan 2025",
+     "url": "https://www.onthesnow.co.uk/piemonte/sestriere/reviews"
+    },
+    {
+     "text": "If you're a complete beginner, Sestriere may be a good place to start",
+     "source": "OnTheSnow review, Jan 2025",
+     "url": "https://www.onthesnow.co.uk/piemonte/sestriere/reviews"
+    },
+    {
+     "text": "lovely open plateau to have all family centrally located",
+     "source": "Snowheads, via search snippet",
+     "url": ""
+    },
+    {
+     "text": "they close connection to Sauze anytime the wind gets over 25 Kmph leaving you with 1/4 of the resort to ski",
+     "source": "Snowheads, via search snippet",
+     "url": ""
+    }
+   ],
+   "downsides": [
+    "Wind shuts the upper lifts and the Sauze and Sansicario links. Expect at least one of the three days to be affected.",
+    "No bus or shared shuttle from Turin. A private minibus costs £276–432 each way.",
+    "Saturday crowds from Turin, 1970s apartment blocks and quiet evenings.",
+    "No catered chalets for a short stay. Shackleton has 19 rooms and its availability is unknown.",
+    "Lift passes are already on mid/high-season prices from 23 Jan, and the under-16 pass is barely cheaper than the adult one."
+   ],
+   "kids_fun": [
+    "Hotel pool afternoons at Shackleton.",
+    "Snow-tubing and the ice rink in the village (not confirmed for these dates).",
+    "A first family run down long blue Piste 26 from Fraiteve, if the instructor approves."
+   ],
+   "day_plan": [
+    {
+     "day": "Fri",
+     "plan": "Flights land 09:40, 10:35 and 11:10. One minibus at 11:15, at the hotel about 12:50. Kit hire and lunch. Kids' private 14:30–16:30 from the Cit-Roc hut. Dads ski Fraiteve and the Sises reds. Pool, then half-board dinner."
+    },
+    {
+     "day": "Sat",
+     "plan": "Dads on the first Banchetta chair at 08:45 for Motta and Kandahar laps, then Fraiteve to the Sansicario reds. Kids' private 09:30–12:30. Lunch together, then gentle village blues with one duty dad."
+    },
+    {
+     "day": "Sun",
+     "plan": "Dads tour to Montgenèvre, turning back by 13:30, or stay on Sises and Motta if it is windy at breakfast. Kids' private 09:30–12:30. Afternoon family run on Piste 26 if the instructor agrees."
+    },
+    {
+     "day": "Mon",
+     "plan": "Dads ski 08:30–11:30. Kids' last private 09:30–11:30 with a show-the-dads run. Transfer at 12:30, at Turin about 14:15 for the Málaga 16:25 and the evening London flights."
+    }
+   ],
+   "places": [
+    {
+     "name": "Sestriere centre",
+     "kind": "centre",
+     "lat": 44.95845,
+     "lng": 6.87869
+    },
+    {
+     "name": "Olimpionica (Cit-Roc)",
+     "kind": "school",
+     "lat": 44.95598,
+     "lng": 6.88109
+    },
+    {
+     "name": "Scuola Nazionale Sci",
+     "kind": "school",
+     "lat": 44.9569,
+     "lng": 6.88171
+    },
+    {
+     "name": "Borgata school area",
+     "kind": "school",
+     "lat": 44.97165,
+     "lng": 6.89363
+    },
+    {
+     "name": "Garnel beginner area",
+     "kind": "beginner",
+     "lat": 44.95379,
+     "lng": 6.87485
+    },
+    {
+     "name": "Banchetta top station",
+     "kind": "lift",
+     "lat": 44.95624,
+     "lng": 6.91665
+    },
+    {
+     "name": "Fraiteve top station",
+     "kind": "lift",
+     "lat": 44.97645,
+     "lng": 6.85988
+    },
+    {
+     "name": "Shackleton Resort",
+     "kind": "stay",
+     "lat": 44.95816,
+     "lng": 6.87558
+    },
+    {
+     "name": "Grand Hotel Sestriere",
+     "kind": "stay",
+     "lat": 44.95865,
+     "lng": 6.87653
+    },
+    {
+     "name": "Hotel Cristallo",
+     "kind": "stay",
+     "lat": 44.95716,
+     "lng": 6.88032
+    },
+    {
+     "name": "Principi di Piemonte",
+     "kind": "stay",
+     "lat": 44.95018,
+     "lng": 6.87426
+    },
+    {
+     "name": "Villaggio Olimpico",
+     "kind": "stay",
+     "lat": 44.95536,
+     "lng": 6.87387
+    }
+   ],
+   "unverified": "Shackleton availability, 2026/27 rates, minimum stay and family-room layout, Shackleton distance to the nearest lift base, Olimpionica price for 4 children, transfer price for 29 Jan, Grand Hotel half-board basis, Cristallo and Principi di Piemonte prices, Garnel as the main beginner zone, tubing and ice rink on our dates",
+   "dates_why": "Málaga to Turin is direct only on Friday out and Monday back, so this one is 3 nights."
+  },
+  {
+   "id": "warth",
+   "rank": 3,
+   "name": "Warth-Schröcken",
+   "country": "Austria",
+   "area": "Ski Arlberg (Vorarlberg)",
+   "headline": "Snowiest base in the Alps, daily English kids' groups, Lech for the dads.",
+   "verdict": "Warth has the best snow record on the list, English beginner groups that start any day, and pool hotels beside the Steffisalp lift and Pauli's kids' area. The dads get Lech and the whole Ski Arlberg area on the same pass via the Auenfeldjet. The cost is a 2-hour transfer from Memmingen, double the 1-hour wish, and no hotel has yet confirmed a 4-night stay from Friday.",
+   "dates": "Fri 29 Jan → Tue 2 Feb (4 nights)",
+   "gateway": {
+    "iata": "FMM",
+    "city": "Memmingen",
+    "transfer_text": "2h00",
+    "transfer_detail": "About 2h, 146 km via Kempten, Reutte and the Lechtal. That is over the 1-hour wish. Private 8-seat minibus about €550–650 (≈£480–570) each way for 7 (estimate, no minibus quote found). Operators: Alps2Alps, Suntransfers, Holiday Taxis, mytransfers, airport taxis Fekler and Maier. The route avoids the Flexen Pass. No shared shuttle or practical train."
+   },
+   "flights_total": "≈ €350",
+   "flights": {
+    "malaga": [
+     {
+      "date": "Fri 29",
+      "text": "Ryanair 07:45 → 10:35 · €28"
+     },
+     {
+      "date": "Tue 2",
+      "text": "Ryanair 20:05 → 23:00 · €30"
+     }
+    ],
+    "london": [
+     {
+      "date": "Fri 29",
+      "text": "STN Ryanair 10:50 → 13:30 · €26"
+     },
+     {
+      "date": "Thu 28",
+      "text": "Alt: STN Ryanair 13:25 → 16:05 · €18"
+     },
+     {
+      "date": "Tue 2",
+      "text": "STN Ryanair 14:35 → 15:30 · €20"
+     }
+    ],
+    "note": "On Friday the two groups land 3 hours apart (10:35 and 13:30), so one shared minibus means a wait and no skiing that day. On Tuesday London leaves at 14:35 and Málaga at 20:05, so the Málaga pair can ski Tuesday morning but need a second transfer."
+   },
+   "cost": {
+    "adult_text": "£1,350–1,650",
+    "child_text": "£960–1,170",
+    "note": "4 nights · 4*S half-board hotel, 4-day Ski Arlberg pass, transfer share, kit hire; child incl. 4 days group lessons and lunch care. Estimate, tourist tax extra."
+   },
+   "scores": {
+    "travel": 6,
+    "kids_school": 9,
+    "beginner": 8,
+    "strong_skiers": 8,
+    "snow": 10,
+    "accommodation": 7,
+    "value": 7,
+    "overall": 7.8
+   },
+   "score_notes": [
+    "Travel 6: a 2h mountain-road transfer, over the 1-hour wish.",
+    "Kids' school 9: English beginner groups daily at 10:00, rated 4.8.",
+    "Strong skiers 8: local runs are modest, but Lech and Zürs are on the same pass.",
+    "Accommodation 7: ski-in pool hotels, but no catered chalet and short stays unconfirmed."
+   ],
+   "stats": {
+    "area_text": "66 km local · 301 km Ski Arlberg linked",
+    "items": [
+     {
+      "v": "1,500 m",
+      "n": "village altitude"
+     },
+     {
+      "v": "2,050 m",
+      "n": "top local lift"
+     },
+     {
+      "v": "60–66 km",
+      "n": "local pistes"
+     },
+     {
+      "v": "301 km",
+      "n": "Ski Arlberg linked"
+     },
+     {
+      "v": "~15",
+      "n": "local lifts"
+     },
+     {
+      "v": "~11 m",
+      "n": "resort's claimed avg snowfall"
+     },
+     {
+      "v": "150–250 cm",
+      "n": "typical late-Jan depth (estimate)"
+     }
+    ],
+    "split": null,
+    "snow": "Commonly called the snowiest ski area in the Alps, with the resort claiming nearly 11 m a year at 1,600 m (OnTheSnow gives only 352 cm). Late-January depth is usually well over a metre, but mild Atlantic winds can make snow quality variable.",
+    "crowds": "Low on a late-January weekend; Vienna's half-term from 30 Jan matters less in Vorarlberg and Bavarian holidays (8 to 12 Feb) do not clash."
+   },
+   "lift_pass": "4-day Ski Arlberg adult €331 (≈£290) / child born 2011–2018 €193 (≈£170) (2026/27, skiarlberg.at, marked provisional). Kids born 2019 or later buy a daily 'Snowman' ticket at €11. No family tickets.",
+   "school": {
+    "name": "Ski School Warth",
+    "url": "https://www.checkyeti.com/en/d/129/2067",
+    "short": "English groups, start any day",
+    "why": "It runs English-speaking beginner groups for ages 4 to 12 every day at 10:00, so a mid-week start works. It has lunch care and meets a short walk from the hotels.",
+    "format": "Group, 4 h from 10:00, every day 6 Dec 2026 to 9 Apr 2027, ages 4 to 12. English among seven languages. Group size not stated; 4+ kids get the full 4 h, 3 kids get 3 h. Beginners meet at Warth 77, 20 minutes early.",
+    "price": "From €108/day (≈£95), about €432 for 4 days; lunch care with meal €18/day. Private for all four about €490 for 4 h. Verified on CheckYeti, 5 Dec 2026.",
+    "rating": "4.8 CheckYeti (16 reviews)",
+    "quotes": [
+     {
+      "text": "The children had the time of their lives. Entertainment and learning to ski at the same time.",
+      "source": "CheckYeti review (site translation), Nele, Belgium, Apr 2024",
+      "url": ""
+     },
+     {
+      "text": "Dear, committed teachers. Learned a lot in 4 days.",
+      "source": "CheckYeti review (site translation), Lydia, Netherlands, Mar 2024",
+      "url": ""
+     },
+     {
+      "text": "Very good result, the children were already in the big lift on the second day.",
+      "source": "CheckYeti review (site translation), Achim, Germany, Apr 2023",
+      "url": ""
+     }
+    ]
+   },
+   "stays": [
+    {
+     "name": "Wellnesshotel Warther Hof",
+     "type": "hotel",
+     "tier": "splurge",
+     "url": "https://www.wartherhof.at/en/",
+     "price": "Short-stay rate not published. 'Kids snow' offer from €2,303 (≈£2,000) is 7 nights, basis unclear",
+     "availability": "Enquire: no 4-night rule published for our dates",
+     "ski_in": "Steffisalp-Express across the street; Pauli's kids' area directly below; ski school a few minutes' walk",
+     "facilities": "indoor panorama pool, outdoor pool, wild-water canal, sauna village, kids' club (per booking sites), family rooms, all-day board",
+     "rating": "",
+     "quote": null,
+     "lat": 47.2558,
+     "lng": 10.1832
+    },
+    {
+     "name": "Hotel Jägeralpe",
+     "type": "hotel",
+     "tier": "splurge",
+     "url": "https://www.jaegeralpe.at/en/",
+     "price": "'Short Ski' 4-night package from 756 (currency not shown, likely € pp, ≈£660)",
+     "availability": "Likely: a 4-night Short Ski package is listed; check it applies to our dates",
+     "ski_in": "Next to the Jägeralp-Express valley station and the piste",
+     "facilities": "20 m sports pool, outdoor pool, sauna village",
+     "rating": "",
+     "quote": null,
+     "lat": 47.258,
+     "lng": 10.176
+    },
+    {
+     "name": "Sporthotel Steffisalp",
+     "type": "hotel",
+     "tier": "mid",
+     "url": "https://www.steffisalp.at/en/",
+     "price": "Not published",
+     "availability": "Enquire",
+     "ski_in": "Ski-in/ski-out, about 2 min to the Steffisalp lift (booking-site claim)",
+     "facilities": "indoor pool, steam room, après bar",
+     "rating": "",
+     "quote": null,
+     "lat": 47.2553,
+     "lng": 10.1842
+    },
+    {
+     "name": "AlpenParks Hotel & Apartment Arlberg Warth",
+     "type": "residence",
+     "tier": "mid",
+     "url": "",
+     "price": "Family apartments from about €200/night (≈£170) in shoulder season (Snowthere), self-catering",
+     "availability": "Enquire",
+     "ski_in": "Ski-in/ski-out",
+     "facilities": "outdoor pool only",
+     "rating": "",
+     "quote": null,
+     "lat": 47.2566,
+     "lng": 10.1805
+    }
+   ],
+   "reviews": [
+    {
+     "text": "Warth and Schröcken share the snowiest ski area in the Alps.",
+     "source": "Weather2Ski resort guide",
+     "url": "https://www.weathertoski.co.uk/european-resorts-a-z/warth-schröcken-austria/"
+    },
+    {
+     "text": "When other resorts are icy or bare, Warth has powder.",
+     "source": "Snowthere family guide (commercial)",
+     "url": "https://www.snowthere.com/resorts/austria/warth-schrocken"
+    },
+    {
+     "text": "The quiet is the feature.",
+     "source": "Snowthere family guide (commercial)",
+     "url": "https://www.snowthere.com/resorts/austria/warth-schrocken"
+    },
+    {
+     "text": "Simply fantastic, we'll definitely go back!",
+     "source": "OnTheSnow user review, Feb 2024",
+     "url": "https://www.onthesnow.co.uk/vorarlberg/warth-schroecken/reviews.html"
+    },
+    {
+     "text": "Small resort made up of 3-4 villages. Limited number of slopes and few nice bars.",
+     "source": "OnTheSnow user review, Feb 2024",
+     "url": "https://www.onthesnow.co.uk/vorarlberg/warth-schroecken/reviews.html"
+    },
+    {
+     "text": "Prices for food and drinks in the huts are very high.",
+     "source": "OnTheSnow user review, Jan 2025",
+     "url": "https://www.onthesnow.co.uk/vorarlberg/warth-schroecken/reviews.html"
+    }
+   ],
+   "downsides": [
+    "The transfer is about 2 hours each way, double the 1-hour wish.",
+    "No catered chalet takes a short stay here; UK operators sell weekly only. Expect a half-board hotel.",
+    "Neither main hotel has confirmed 4 nights from Friday; the Warther Hof kids' offer needs 7 nights.",
+    "Local runs are limited (about 60 to 66 km), so the dads will spend most days over in Lech.",
+    "A tiny village with little nightlife or shopping, and hut prices are high.",
+    "Friday arrivals are 3 hours apart and Tuesday departures need two transfers."
+   ],
+   "kids_fun": [
+    "Warther Hof pools and wild-water canal",
+    "Tobogganing",
+    "Horse-drawn sleigh rides",
+    "Pauli's kids' area play tent and carousel"
+   ],
+   "day_plan": [
+    {
+     "day": "Fri",
+     "plan": "Málaga lands 10:35, London 13:30. Share one minibus and reach Warth late afternoon. Kit hire, then the pool."
+    },
+    {
+     "day": "Sat",
+     "plan": "Kids start Ski School Warth at 10:00 (Warth 77) with lunch care. Dads warm up on Warth, then take the Auenfeldjet to Lech."
+    },
+    {
+     "day": "Sun",
+     "plan": "Kids' lessons day 2. Dads ski Lech and Zürs on the Ski Arlberg pass, back for pick-up at 14:00."
+    },
+    {
+     "day": "Mon",
+     "plan": "Kids' lessons day 3. Late afternoon, everyone skis the easy runs together above Pauli's area."
+    },
+    {
+     "day": "Tue",
+     "plan": "London group leaves mid-morning for the 14:35 flight. Fred and Ruby ski the morning and leave mid-afternoon for the 20:05."
+    }
+   ],
+   "places": [
+    {
+     "name": "Warth centre",
+     "kind": "centre",
+     "lat": 47.256,
+     "lng": 10.183
+    },
+    {
+     "name": "Pauli's kids' area",
+     "kind": "beginner",
+     "lat": 47.2555,
+     "lng": 10.1826
+    },
+    {
+     "name": "Salober kids' area",
+     "kind": "beginner",
+     "lat": 47.256,
+     "lng": 10.148
+    },
+    {
+     "name": "Steffisalp-Express",
+     "kind": "lift",
+     "lat": 47.2557,
+     "lng": 10.1837
+    },
+    {
+     "name": "Ski School Warth",
+     "kind": "school",
+     "lat": 47.2562,
+     "lng": 10.1822
+    },
+    {
+     "name": "Warther Hof",
+     "kind": "stay",
+     "lat": 47.2558,
+     "lng": 10.1832
+    },
+    {
+     "name": "Hotel Jägeralpe",
+     "kind": "stay",
+     "lat": 47.258,
+     "lng": 10.176
+    },
+    {
+     "name": "Sporthotel Steffisalp",
+     "kind": "stay",
+     "lat": 47.2553,
+     "lng": 10.1842
+    },
+    {
+     "name": "AlpenParks Warth",
+     "kind": "stay",
+     "lat": 47.2566,
+     "lng": 10.1805
+    }
+   ],
+   "unverified": "All map coordinates are approximate, plotted from memory (±300 m; Jägeralpe and Salober low confidence), 4-night availability from Fri 29 Jan at Warther Hof, Jägeralpe and Steffisalp, whether Jägeralpe's Short Ski package covers our dates and its currency, hotel review scores, English instructor for a 4-kid beginner group on our dates, minibus transfer quote FMM to Warth, ski school group size, full piste split, snowmaking cover, snowfall figure (11 m claim vs 352 cm), kids' club at Warther Hof (booking-site claim only)",
+   "dates_why": "Memmingen flights are cheapest and best timed Friday out, Tuesday back."
+  },
+  {
+   "id": "les-gets",
+   "rank": 4,
+   "name": "Les Gets",
+   "country": "France",
+   "area": "Portes du Soleil",
+   "headline": "Gentlest beginner slopes and a verified chalet price, with real snow risk.",
+   "verdict": "Les Gets has the gentlest beginner terrain on the shortlist and the only verified catered price: £857 pp at Chalet Marjorie for Thu 28 Jan, 4 nights, with a hot tub and free kids' high tea. It ranks lower because of snow. The village sits at 1,172 m, its January average base is 41 cm against 116 cm at Avoriaz, and in 2023/24 it averaged 12 cm all season. Marjorie is a large shared chalet-hotel about 5 minutes' walk from the gondola, so you give up privacy and ski-in, and the dads must travel for the best Portes du Soleil terrain.",
+   "dates": "Thu 28 Jan → Mon 1 Feb (4 nights)",
+   "gateway": {
+    "iata": "GVA",
+    "city": "Geneva",
+    "transfer_text": "1h–1h15",
+    "transfer_detail": "SkiWeekends shared Geneva transfer included at Marjorie; Sno asks guests to land by 16:00. Private 8-seater estimate €260–400 one way."
+   },
+   "flights_total": "≈ €800–1,000",
+   "flights": {
+    "malaga": [
+     {
+      "date": "Thu 28",
+      "text": "easyJet U2 1388 15:45 → 18:15 · €30"
+     },
+     {
+      "date": "Mon 1",
+      "text": "SWISS 11:25 → 13:55 · €120"
+     }
+    ],
+    "london": [
+     {
+      "date": "Thu 28",
+      "text": "LTN easyJet 08:00 → 10:45 · £66"
+     },
+     {
+      "date": "Thu 28",
+      "text": "STN Jet2 08:30 → 11:20 · £81"
+     },
+     {
+      "date": "Mon 1",
+      "text": "LGW easyJet 12:40 → 13:20 · £55"
+     },
+     {
+      "date": "Mon 1",
+      "text": "LTN easyJet 10:15 → 11:05 · £22"
+     }
+    ],
+    "note": "London lands mid-morning and fits the shared transfer. The Málaga pair land 18:15, after Sno's land-by-16:00 guide, so ask SkiWeekends or book a private car (about 1h). Monday is a travel day with no skiing."
+   },
+   "cost": {
+    "adult_text": "£1,150–1,250",
+    "child_text": "£1,200–1,450",
+    "note": "4 nights · Chalet Marjorie catered £857 pp (verified) · Les Gets-Morzine or PdS 4-day pass · hire · kids' share of a private each morning Fri to Mon"
+   },
+   "scores": {
+    "travel": 7,
+    "kids_school": 8,
+    "beginner": 9,
+    "strong_skiers": 7,
+    "snow": 5,
+    "accommodation": 8,
+    "value": 7,
+    "overall": 7.3
+   },
+   "score_notes": [
+    "Snow: 1,172 m village, 41 cm January average base, near-snowless 2023/24 at village level.",
+    "Beginner: the Chavannes plateau beginner zone sits apart from main-mountain traffic.",
+    "Strong skiers: local runs are mellow; the best PdS terrain is a lift or bus hop away.",
+    "Accommodation: verified price and hot tub, but a big shared chalet 5 min from the gondola."
+   ],
+   "stats": {
+    "area_text": "~110–120 km local · 600 km linked",
+    "items": [
+     {
+      "v": "1,172 m",
+      "n": "village altitude"
+     },
+     {
+      "v": "~2,002 m",
+      "n": "top lift (Chamossière)"
+     },
+     {
+      "v": "~110–120 km",
+      "n": "Les Gets-Morzine pistes"
+     },
+     {
+      "v": "600 km",
+      "n": "Portes du Soleil pistes"
+     },
+     {
+      "v": "41 cm",
+      "n": "January average base"
+     },
+     {
+      "v": "12 cm",
+      "n": "2023/24 average base"
+     }
+    ],
+    "split": null,
+    "snow": "The weak point. OnTheSnow's January average base is 41 cm against 116 cm at Avoriaz, and in January 2024 the lower runs at Les Gets lost cover. Upper slopes are usually skiable but the village is rain-prone in mild spells.",
+    "crowds": "Low season with no French holiday clash (holidays start 6 Feb). Expect Geneva day-trippers at the Chavannes lifts on Saturday and Sunday from about 09:30 (estimate)."
+   },
+   "lift_pass": "Les Gets-Morzine 4-day adult €192 / child (5–15) €144 (2026/27 web rate, pass.lesgets.com). PdS 3-day €197 / €148 web; PdS 4-day €261 / €196 (avoriaz.com). 10% off for 4+ people buying 4+ day passes together. The 2026/27 free-child offer is not confirmed. Under 5s free.",
+   "school": {
+    "name": "Ski School 360 Les Gets",
+    "url": "https://www.checkyeti.com/en/winter/france/les-gets/english-ski-lessons",
+    "short": "Private for 4, €65/hr",
+    "why": "The cheapest verified kids' private in Les Gets, with high ratings. Kids' groups start on Sunday, so a private is the only way to start on Friday.",
+    "format": "Private for the 4 kids, 3h each morning Fri to Mon at the Chavannes beginner zone. Kids' privates from age 4. English-speaking. Groups (age 4 to 12) start Sunday.",
+    "price": "Kids' private €65/hr (verified, Checkyeti). Rate for 4 children together not confirmed.",
+    "rating": "4.9 Checkyeti (23 and 36 reviews); private lessons 5.0 (37)",
+    "quotes": [
+     {
+      "text": "We were really impressed at how our 5 yr old grandson came in during his first ski lessons.",
+      "source": "Jennifer, UK, Checkyeti review",
+      "url": "https://www.checkyeti.com/en/winter/france/les-gets/english-ski-lessons"
+     }
+    ]
+   },
+   "stays": [
+    {
+     "name": "Chalet Marjorie",
+     "type": "catered chalet",
+     "tier": "mid",
+     "url": "https://www.skiweekends.com/accommodation/les-gets/chalet-marjorie/2/4/1801094400/allboards/alliatas",
+     "price": "£857 pp, 4 nights, catered, transfers and tourist tax included (£733 pp for 3 nights)",
+     "availability": "Verified: Thu 28 Jan 4-night stay priced (Room 301, Classic Plus)",
+     "ski_in": "About 5 min walk (~310 m) to the Chavannes gondola",
+     "facilities": "Outdoor hot tub for 10, steam room, sauna, log fire, boot warmers, free kids' high tea at 6pm. Two family suites would house all 7. Shared house of up to 28 guests",
+     "rating": "Feefo 5-star, Platinum Service Award 2026 (no score shown)",
+     "quote": {
+      "text": "You are, without doubt, the best in the business",
+      "source": "Jude, SkiWeekends guest review, Jan 2026"
+     },
+     "lat": 46.15649,
+     "lng": 6.66484
+    },
+    {
+     "name": "Chalet-Hôtel La Marmotte & Spa",
+     "type": "hotel",
+     "tier": "splurge",
+     "url": "https://www.hotel-marmotte.com/en/",
+     "price": "Enquire. Estimate €250–450 per room per night, half board",
+     "availability": "Enquire",
+     "ski_in": "About 100 m to the Chavannes gondola; chairlift just outside",
+     "facilities": "Indoor pool, jacuzzi, Séréni-Cimes spa (under-16s not allowed in the spa; kids' pool access to confirm), games room",
+     "rating": "Booking 8.3, Kayak 8.7 (1,096), Hotels.com 9.0 (via search summary)",
+     "quote": {
+      "text": "Catch a chairlift from just outside La Marmotte",
+      "source": "France Today, Feb 2018"
+     },
+     "lat": 46.15669,
+     "lng": 6.66751
+    },
+    {
+     "name": "Chalet Hotel Crychar",
+     "type": "hotel",
+     "tier": "splurge",
+     "url": "https://www.expedia.com/Les-Gets-Hoteles-Chalet-Hotel-Crychar.h4056116.Informacion-Hotel",
+     "price": "Enquire",
+     "availability": "Enquire",
+     "ski_in": "About 6 min walk to the Chavannes Express",
+     "facilities": "Indoor pool with waterfall, spa, family suite",
+     "rating": "Hotels.com 10, Expedia 9.8 (via search summary)",
+     "quote": null,
+     "lat": 46.15519,
+     "lng": 6.66819
+    },
+    {
+     "name": "Hôtel Alpina",
+     "type": "hotel",
+     "tier": "mid",
+     "url": "https://www.hotels.com/ho540306/hotel-alpina-les-gets-france",
+     "price": "Enquire",
+     "availability": "Enquire",
+     "ski_in": "About 5 min to the Chavannes Express",
+     "facilities": "Indoor pool, playground, games room, family junior suite for 4",
+     "rating": "9.4 Hotels.com",
+     "quote": null,
+     "lat": 46.155,
+     "lng": 6.66735
+    },
+    {
+     "name": "Chalet Justine",
+     "type": "catered chalet",
+     "tier": "mid",
+     "url": "https://www.ifyouski.com/ski-holidays/accommodation/chalet-justine",
+     "price": "Call for availability",
+     "availability": "Enquire. Arrival days and price not published",
+     "ski_in": "Short stroll to the Chavannes and Chéry lifts; ~550 m to the centre",
+     "facilities": "Catered, sleeps 8, shared hot tub and sauna in the La Chaumière building",
+     "rating": "",
+     "quote": null,
+     "lat": null,
+     "lng": null
+    }
+   ],
+   "reviews": [
+    {
+     "text": "A very pleasant, family-friendly resort with good ski lifts.",
+     "source": "Charline Rateau, OnTheSnow, Jan 2025",
+     "url": "https://www.onthesnow.co.uk/northern-alps/les-gets/reviews"
+    },
+    {
+     "text": "The only downside is that some years there isn't enough snow.",
+     "source": "Charline Rateau, OnTheSnow, Jan 2025",
+     "url": "https://www.onthesnow.co.uk/northern-alps/les-gets/reviews"
+    },
+    {
+     "text": "Def Les Gets. Took my dh there as a complete novice.",
+     "source": "StillWantingADog, Mumsnet, Aug 2023",
+     "url": "https://www.mumsnet.com/talk/ski-snowboarding/4875698-avoriaz-or-les-gets-beginner"
+    },
+    {
+     "text": "Even in peak weeks, this area is delightfully quiet.",
+     "source": "InTheSnow, on Mont Chéry, Oct 2018",
+     "url": "https://inthesnow.com/les-gets-insiders-guide-mont-chery-hidden-gem"
+    },
+    {
+     "text": "A quieter area with fewer runs but some great reds and blacks on the shaded (north) back side.",
+     "source": "seemorzine, on Mont Chéry",
+     "url": "https://www.seemorzine.com/ski-area/about-advanced-runs-in-the-portes-du-soleil-68667"
+    },
+    {
+     "text": "Snow reliability is a real gamble in warm winters",
+     "source": "Snowthere",
+     "url": "https://www.snowthere.com/resorts/france/les-gets"
+    }
+   ],
+   "downsides": [
+    "Low village (1,172 m): 41 cm January average base and lower runs lost cover in January 2024.",
+    "Marjorie is a shared chalet-hotel for up to 28 guests, and it is a 5-minute walk in boots to the gondola.",
+    "The dads' best terrain is a lift or bus hop away, about 45 min each way to the main PdS circuits.",
+    "The Málaga flight lands 18:15, after the land-by-16:00 guide for the shared transfer.",
+    "Kids' groups start Sunday, so you need a private for the 4 kids.",
+    "Busy with Geneva day-trippers at weekends (estimate)."
+   ],
+   "kids_fun": [
+    "Musée de la Musique Mécanique, the mechanical music museum.",
+    "Ice rink and torchlit or sledging evenings (not confirmed for 2027).",
+    "Free 6pm kids' high tea and the outdoor hot tub at Marjorie."
+   ],
+   "day_plan": [
+    {
+     "day": "Thu",
+     "plan": "London group lands mid-morning and takes the shared transfer, about 1h. Collect hire and settle in. Málaga pair arrive in the evening."
+    },
+    {
+     "day": "Fri",
+     "plan": "Kids: 3h private at the Chavannes beginner zone, up the Chavannes gondola. Dads: Mont Chéry blacks, or head over to Avoriaz for the bigger terrain on the quietest day."
+    },
+    {
+     "day": "Sat",
+     "plan": "Kids: private in the morning. Dads: start early to beat the weekend crowds at the Chavannes lifts, then ski over to the Lindarets for lunch."
+    },
+    {
+     "day": "Sun",
+     "plan": "Kids: private in the morning, then all 7 ski together on the Chavannes side if the kids are ready."
+    },
+    {
+     "day": "Mon",
+     "plan": "Pack and transfer for the late-morning flights. No skiing."
+    }
+   ],
+   "places": [
+    {
+     "name": "Les Gets centre",
+     "kind": "centre",
+     "lat": 46.15853,
+     "lng": 6.66982
+    },
+    {
+     "name": "Chavannes gondola",
+     "kind": "lift",
+     "lat": 46.15696,
+     "lng": 6.66873
+    },
+    {
+     "name": "Chavannes Express",
+     "kind": "lift",
+     "lat": 46.15678,
+     "lng": 6.66828
+    },
+    {
+     "name": "Mont Chéry gondola",
+     "kind": "lift",
+     "lat": 46.16066,
+     "lng": 6.66988
+    },
+    {
+     "name": "Chavannes beginners",
+     "kind": "beginner",
+     "lat": 46.15028,
+     "lng": 6.68549
+    },
+    {
+     "name": "ESF Les Gets",
+     "kind": "school",
+     "lat": 46.15831,
+     "lng": 6.67005
+    },
+    {
+     "name": "Chalet Marjorie",
+     "kind": "stay",
+     "lat": 46.15649,
+     "lng": 6.66484
+    },
+    {
+     "name": "La Marmotte",
+     "kind": "stay",
+     "lat": 46.15669,
+     "lng": 6.66751
+    },
+    {
+     "name": "Crychar",
+     "kind": "stay",
+     "lat": 46.15519,
+     "lng": 6.66819
+    },
+    {
+     "name": "Hôtel Alpina",
+     "kind": "stay",
+     "lat": 46.155,
+     "lng": 6.66735
+    }
+   ],
+   "unverified": "Ski School 360 rate for 4 kids together and its meeting point, whether Marjorie's shared transfer meets the 18:15 Málaga arrival, 2026/27 free-child lift offer, La Marmotte, Crychar and Alpina rates and kids' pool access, Chalet Justine dates and price, ski hire prices, Les Gets piste split",
+   "dates_why": "Chalet Marjorie's 4-night catered break starts on a Thursday."
+  },
+  {
+   "id": "kitzbuhel",
+   "rank": 5,
+   "name": "Kitzbühel",
+   "country": "Austria",
+   "area": "KitzSki (Hahnenkamm side)",
+   "headline": "Big terrain and a top kids' school, but costly Munich flights from Málaga.",
+   "verdict": "Kitzbühel gives the dads 233 km of serious terrain and the kids Element3, an English-speaking school with groups of 6 that start any day. Three pool hotels sit beside the Hahnenkamm gondola and the nursery slopes. It ranks fifth because Fred and Ruby must fly via Munich at about €425–475 return each, the town is expensive, and with a 2,000 m top the snow depends on a cold January.",
+   "dates": "Fri 29 Jan → Mon 1 Feb (3 nights), or to Tue 2 Feb (4 nights)",
+   "gateway": {
+    "iata": "MUC",
+    "city": "Munich",
+    "transfer_text": "1h50–2h",
+    "transfer_detail": "About 1h50 to 2h by road (estimate), over the 1-hour wish. Private from €346.57 one way (Transfeero); an 8-seater for 7 probably €400–500 (≈£350–430) each way (estimate). Alps2Alps shared from €42 pp. Train 2h16 to 2h40 with 1 or 2 changes, hard with kids and ski bags."
+   },
+   "flights_total": "≈ €1,900",
+   "flights": {
+    "malaga": [
+     {
+      "date": "Fri 29",
+      "text": "Discover 11:55 → 14:55 · €237"
+     },
+     {
+      "date": "Mon 1",
+      "text": "Discover 12:20 → 15:25 · €238 (same on Tue)"
+     }
+    ],
+    "london": [
+     {
+      "date": "Fri 29",
+      "text": "LGW easyJet 12:15 → 15:10 · £41"
+     },
+     {
+      "date": "Fri 29",
+      "text": "LHR 11:10 → 14:00 · LHR range £77–176"
+     },
+     {
+      "date": "Mon 1",
+      "text": "LHR Lufthansa/BA, about 13 a day · from £87"
+     }
+    ],
+    "note": "Friday works well: Málaga lands 14:55 and Gatwick 15:10, so one 8-seater can take everyone. Arrival is too late for Friday lessons, so the kids start Saturday (or fly Thu, Málaga €187, to start Friday). Midday returns mean no skiing on the last day."
+   },
+   "cost": {
+    "adult_text": "£1,220–1,530",
+    "child_text": "£960–1,140",
+    "note": "4 nights · half-board hotel, 4-day pass, kit hire, Munich private transfer share; child incl. 4 days Element3 and lunch care. Estimate, adapted from the Salzburg-based figure."
+   },
+   "scores": {
+    "travel": 5,
+    "kids_school": 9,
+    "beginner": 7,
+    "strong_skiers": 8,
+    "snow": 6,
+    "accommodation": 8,
+    "value": 5,
+    "overall": 7.0
+   },
+   "score_notes": [
+    "Travel 5: Málaga flights to Munich cost about €425–475 return each, and the transfer is about 2h.",
+    "Kids' school 9: Element3 runs English groups of max 6 that start any day.",
+    "Snow 6: 800 to 2,000 m, so it leans on snowmaking in a mild spell.",
+    "Value 5: expensive town, €307 adult pass, plus the Munich flights."
+   ],
+   "stats": {
+    "area_text": "233 km · 1,200 m vertical",
+    "items": [
+     {
+      "v": "800 m",
+      "n": "town altitude"
+     },
+     {
+      "v": "2,000 m",
+      "n": "top lift"
+     },
+     {
+      "v": "233 km",
+      "n": "KitzSki pistes"
+     },
+     {
+      "v": "58",
+      "n": "lifts"
+     },
+     {
+      "v": "7 km",
+      "n": "longest run (Pengelstein)"
+     },
+     {
+      "v": "1,260+",
+      "n": "snow guns"
+     },
+     {
+      "v": "40–80 cm",
+      "n": "typical late-Jan top depth (estimate)"
+     }
+    ],
+    "split": {
+     "green": 0,
+     "blue": 48,
+     "red": 33,
+     "black": 19
+    },
+    "snow": "Late January is normally the safest window, but the low altitude means a warm spell brings machine-made snow and icy or closed valley home runs. Late-January depth was not verified.",
+    "crowds": "Moderate; busier on Sat 30 and Sun 31 Jan as Vienna's half-term (1 to 6 Feb) starts. The Hahnenkamm race is the week before, so no clash."
+   },
+   "lift_pass": "4-day adult €307 (≈£270) / child born 2011–2020 €153.50 (≈£130); 3-day €244 / €122 (2026/27, KitzSki). Born 2021 or later free; €5 keycard each; valley practice lifts free. No family deals.",
+   "school": {
+    "name": "Element3 Kitzbühel",
+    "url": "https://www.element3.at/en/ski-school/",
+    "short": "Max 6 per group, starts any day",
+    "why": "It is the only school here with English confirmed and a start bookable any day. Its Kinderland meeting point is at the door of Hotel Rasmushof.",
+    "format": "Group, ages 4 to 12, daily 9:45 to 15:00 (meet 9:30), max 6 per group, German and English. Meets at the Kinderland, Hermann-Reisch-Weg 15/16. Fallback: Rote Teufel at Kinderwiese Mocking, where kids join an existing group at 9:45 on any day.",
+    "price": "€325 for 3 days (≈£280), €400 for 4 days (≈£350); lunch care €15/day. Private 4 h €400, +€30 per extra person. Verified.",
+    "rating": "4.9 CheckYeti (24 reviews)",
+    "quotes": [
+     {
+      "text": "Very sweet and friendly teachers. Well organized!",
+      "source": "CheckYeti review (translated), NL, Mar 2026",
+      "url": "https://www.checkyeti.com/en/d/218/1036"
+     },
+     {
+      "text": "Great instructor with very personalized approach",
+      "source": "CheckYeti review, USA, Feb 2025",
+      "url": "https://www.checkyeti.com/en/d/218/1036"
+     },
+     {
+      "text": "My daughter loved it and the teachers were very nice!!",
+      "source": "CheckYeti review (translated), DE, Feb 2026",
+      "url": "https://www.checkyeti.com/en/d/218/1036"
+     }
+    ]
+   },
+   "stays": [
+    {
+     "name": "Hotel Rasmushof",
+     "type": "hotel",
+     "tier": "splurge",
+     "url": "https://www.rasmushof.at/en/",
+     "price": "From €114/night (≈£100); packages from €670 pp (≈£580); half board available",
+     "availability": "Enquire: tourist board lists 'short stays welcome'",
+     "ski_in": "Ski-in/ski-out on the Streif finish; Element3 Kinderland and Rasmusleiten practice lift at the door",
+     "facilities": "indoor pool, sauna, 80 m² family room with extra beds",
+     "rating": "4.8/5 kitzbuehel.com (265); 9.1 KAYAK (336)",
+     "quote": {
+      "text": "Überschaubare Wellness- und Sportmöglichkeiten",
+      "source": "Guest review, German (modest spa and sports facilities)"
+     },
+     "lat": 47.4435,
+     "lng": 12.3855
+    },
+    {
+     "name": "Hotel Kaiserhof",
+     "type": "hotel",
+     "tier": "splurge",
+     "url": "https://www.kitzbuehel.com/en/holiday/book-accommodation/details/hotel-kaiserhof-kitzbuehel/",
+     "price": "From €230/night (≈£200); five-course half-board dinner",
+     "availability": "Enquire direct; Inghams sells Saturday 7 nights only",
+     "ski_in": "Ski-in/ski-out, 50 m from the Hahnenkamm valley station; Mocking about 100 m",
+     "facilities": "panoramic indoor pool, kids' playroom, 2-bedroom suite sleeps 4",
+     "rating": "4.7/5 kitzbuehel.com (1,170)",
+     "quote": {
+      "text": "Hervorragendes Wintersporthotel. Tolle Lage.",
+      "source": "kitzbuehel.com guest review, German (excellent winter-sports hotel, great location)"
+     },
+     "lat": 47.4462,
+     "lng": 12.3878
+    },
+    {
+     "name": "Aktivhotel Schweizerhof",
+     "type": "hotel",
+     "tier": "mid",
+     "url": "https://www.kitzbuehel.com/en/holiday/book-accommodation/details/aktivhotel-schweizerhof-kitzbuehel/",
+     "price": "From €123/night (≈£110); half board",
+     "availability": "Enquire",
+     "ski_in": "Right next to the Hahnenkamm cable car (listing also says 0.4 km)",
+     "facilities": "indoor pool, kids' playroom, 2-bedroom family rooms sleep 4, family suite 61 m²",
+     "rating": "4.8/5 kitzbuehel.com (390)",
+     "quote": {
+      "text": "Tolle Zimmer in ausgezeichneter Lage.",
+      "source": "kitzbuehel.com guest review, German (great rooms, excellent location)"
+     },
+     "lat": 47.4465,
+     "lng": 12.3882
+    },
+    {
+     "name": "Chalet Linda (Ifyouski)",
+     "type": "catered chalet",
+     "tier": "mid",
+     "url": "https://www.ifyouski.com/ski-holidays/accommodation/chalet-linda-1",
+     "price": "Not published",
+     "availability": "Enquire by phone; short breaks not stated",
+     "ski_in": "5 to 6 min walk to the gondola and ski school",
+     "facilities": "catered chalet-hotel for 28 to 35; cooked breakfast, afternoon tea, 3-course dinner with wine; quad rooms",
+     "rating": "",
+     "quote": null,
+     "lat": null,
+     "lng": null
+    }
+   ],
+   "reviews": [
+    {
+     "text": "Low base altitude means reliance on snowmaking in warmer spells",
+     "source": "inthesnow resort guide",
+     "url": "https://www.inthesnow.com/resort/kitzbuhel"
+    },
+    {
+     "text": "expensive town centre",
+     "source": "inthesnow resort guide",
+     "url": "https://www.inthesnow.com/resort/kitzbuhel"
+    },
+    {
+     "text": "Not the best choice for a quiet, low-key ski trip",
+     "source": "inthesnow resort guide",
+     "url": "https://www.inthesnow.com/resort/kitzbuhel"
+    }
+   ],
+   "downsides": [
+    "Málaga to Munich costs about €425–475 return each; the group total is about €1,900 against about €350 via Memmingen.",
+    "The transfer is 1h50 to 2h, well over the 1-hour wish.",
+    "Top lift is only 2,000 m, so a mild January means slushy or icy home runs.",
+    "Kitzbühel blues are steep, so the step from the practice lifts to the mountain is big for cautious kids.",
+    "No catered chalet takes a short stay; Chalet Linda is a big chalet-hotel with short breaks unconfirmed.",
+    "Expensive town, and busier from Sat 30 Jan with Vienna's half-term."
+   ],
+   "kids_fun": [
+    "Aquarena pool in town",
+    "Floodlit toboggan run at Gaisberg (Kirchberg)",
+    "Wildpark Aurach",
+    "Horse-drawn sleigh rides"
+   ],
+   "day_plan": [
+    {
+     "day": "Fri",
+     "plan": "Málaga lands 14:55, Gatwick 15:10. One 8-seater to Kitzbühel, in by early evening. Kit hire and the hotel pool."
+    },
+    {
+     "day": "Sat",
+     "plan": "Kids meet Element3 at 9:30 at the Kinderland with lunch care. Dads ride the Hahnenkamm gondola and ski Hahnenkamm and Pengelstein."
+    },
+    {
+     "day": "Sun",
+     "plan": "Kids' lessons day 2. Dads do the KitzSkiWelt Tour or the 7 km Pengelstein run, back for 15:00 pick-up."
+    },
+    {
+     "day": "Mon",
+     "plan": "On 3 nights, leave about 08:00 for the 12:20 Málaga flight. On 4 nights, kids' lessons day 3 and a family ski on the practice lifts."
+    },
+    {
+     "day": "Tue",
+     "plan": "4-night option only: leave early for the 12:20 Málaga and midday London flights."
+    }
+   ],
+   "places": [
+    {
+     "name": "Kitzbühel centre",
+     "kind": "centre",
+     "lat": 47.4464,
+     "lng": 12.3922
+    },
+    {
+     "name": "Hahnenkamm gondola",
+     "kind": "lift",
+     "lat": 47.4467,
+     "lng": 12.3876
+    },
+    {
+     "name": "Kinderwiese Mocking",
+     "kind": "beginner",
+     "lat": 47.447,
+     "lng": 12.387
+    },
+    {
+     "name": "Rote Teufel meeting",
+     "kind": "school",
+     "lat": 47.447,
+     "lng": 12.387
+    },
+    {
+     "name": "Element3 Kinderland",
+     "kind": "school",
+     "lat": 47.4432,
+     "lng": 12.3851
+    },
+    {
+     "name": "Hotel Rasmushof",
+     "kind": "stay",
+     "lat": 47.4435,
+     "lng": 12.3855
+    },
+    {
+     "name": "Hotel Kaiserhof",
+     "kind": "stay",
+     "lat": 47.4462,
+     "lng": 12.3878
+    },
+    {
+     "name": "Schweizerhof",
+     "kind": "stay",
+     "lat": 47.4465,
+     "lng": 12.3882
+    }
+   ],
+   "unverified": "Short-stay availability at Rasmushof, Kaiserhof and Schweizerhof for 29 Jan, Chalet Linda short breaks and location, Munich transfer time and 8-seater price, London return times and fares from Munich, late-January snow depth, snowmaking coverage, city tax child exemption, Rote Teufel English instruction, all coordinates approximate, off-slope and food suggestions, forum opinions (Snowheads, Reddit, TripAdvisor not checked)",
+   "dates_why": "Hotels take any arrival day and Munich flights run daily, so 3 or 4 nights both work."
+  },
+  {
+   "id": "borovets",
+   "rank": 6,
+   "name": "Borovets",
+   "country": "Bulgaria",
+   "area": "Rila Mountains",
+   "headline": "Cheapest and easiest for the kids, but small and busy on our weekend.",
+   "verdict": "Borovets is the cheapest option and the kids' set-up is simple: Rila Hotel has a pool, the nursery slope at its door and a ski school that meets outside. It ranks low because our dates fall in Bulgaria's school break (30 Jan to 2 Feb 2027), so Saturday to Monday will be among the busiest days of the winter, and 58 km of piste will feel small to the dads by day three. Borosport has not confirmed English, so book Snow Masters, which lists English, if Borosport will not confirm it in writing.",
+   "dates": "Fri 29 Jan → Mon 1 Feb (3 nights)",
+   "gateway": {
+    "iata": "SOF",
+    "city": "Sofia",
+    "transfer_text": "1h15",
+    "transfer_detail": "68 km, allow 90 min after snow. No shared shuttle. hoppa: MPV for 5 from £130, minibus for 8 from £145 (widget shows £173.56). Two vehicles on Friday (about £280–320), one minibus back on Monday."
+   },
+   "flights_total": "≈ €580",
+   "flights": {
+    "malaga": [
+     {
+      "date": "Fri 29",
+      "text": "Ryanair FR3622 06:55 → 11:30 · €35"
+     },
+     {
+      "date": "Mon 1",
+      "text": "Ryanair FR3623 21:00 → 23:50 · €27"
+     }
+    ],
+    "london": [
+     {
+      "date": "Fri 29",
+      "text": "STN Ryanair 06:00 → 11:05 · €53"
+     },
+     {
+      "date": "Fri 29",
+      "text": "LTN Wizz 08:15 → 13:25 · £48"
+     },
+     {
+      "date": "Mon 1",
+      "text": "LTN Wizz 18:00 → 19:35 · £67"
+     },
+     {
+      "date": "Mon 1",
+      "text": "STN Ryanair 22:00 → 23:20 · €38"
+     }
+    ],
+    "note": "Stansted and Málaga land at 11:05 and 11:30 and can share one vehicle at 11:45; Luton arrivals at 13:25 need a second. Late Monday flights allow most of Monday on snow, but everyone gets home around midnight. There is no Tuesday flight to Málaga."
+   },
+   "cost": {
+    "adult_text": "£550–650",
+    "child_text": "£600–750",
+    "note": "3 nights half board at Rila Hotel (3 Superior Twins, published rates, ±20%), 4-day early-bird pass, kit hire, transfer share; child includes Borosport privates. Excludes flights. Estimate."
+   },
+   "scores": {
+    "travel": 7,
+    "kids_school": 6,
+    "beginner": 7,
+    "strong_skiers": 5,
+    "snow": 7,
+    "accommodation": 7,
+    "value": 9,
+    "overall": 6.6
+   },
+   "score_notes": [
+    "Cheapest set-up: published half-board rates and €118 for a 3-hour private for up to 4.",
+    "58 km with 9% difficult terrain. Three days is about the limit for the dads.",
+    "Kids' school held at 6 until Borosport confirms English in writing.",
+    "Bulgarian school break fills the slopes and the gondola from Saturday to Monday."
+   ],
+   "stats": {
+    "area_text": "58 km · 1,235 m vertical",
+    "items": [
+     {
+      "v": "1,315 m",
+      "n": "base altitude"
+     },
+     {
+      "v": "2,550 m",
+      "n": "top lift"
+     },
+     {
+      "v": "58 km",
+      "n": "pistes"
+     },
+     {
+      "v": "13",
+      "n": "lifts"
+     },
+     {
+      "v": "60–120 cm",
+      "n": "typical late-Jan upper depth (estimate)"
+     },
+     {
+      "v": "1h15",
+      "n": "transfer from Sofia"
+     }
+    ],
+    "split": {
+     "green": 0,
+     "blue": 41,
+     "red": 50,
+     "black": 9
+    },
+    "snow": "The highest base on the shortlist at 1,315 m, with a 2,550 m top. Snowmaking is described as comprehensive, but no coverage figure is published, and the late-January depth is an estimate.",
+    "crowds": "Bulgaria's school break runs 30 Jan to 2 Feb 2027, so Saturday to Monday are peak domestic days with 30-minute queues reported; Friday is a school day and the quietest."
+   },
+   "lift_pass": "4-day adult €190.60 / child (7–13) €117.60 (2026/27 early-bird prices valid until 14 Dec, borovets-bg.com). Under-7s ski free with a paying adult.",
+   "school": {
+    "name": "Borosport",
+    "url": "https://www.borovets-bg.com/en/services/ski-and-snowboard-school",
+    "short": "Private for 4, English unconfirmed",
+    "why": "It meets in front of Rila Hotel, so there is no walk in boots, and it charges per instructor for up to 4 people. Its 2026/27 page does not mention English. Snow Masters, about 73 m away, lists English for kids' privates.",
+    "format": "Private, up to 4 people per instructor, 1 to 4 h. Ask for two named English-speaking instructors, 2 kids each, Fri afternoon and Sat, Sun and Mon mornings. Beginner groups form only on Sundays and Mondays; Saturdays are privates only.",
+    "price": "3 h private €118 per instructor (verified). Two instructors over 3.5 sessions ≈ €830 (£720), about £180 per child. Booking by 14 Dec 2026 keeps last season's prices. Fallback Snow Masters private €53/h or €200/day.",
+    "rating": "No aggregate rating found. Snow Masters: 5.0 CheckYeti (15)",
+    "quotes": []
+   },
+   "stays": [
+    {
+     "name": "Rila Hotel Borovets",
+     "type": "hotel",
+     "tier": "mid",
+     "url": "https://www.bulgaria-hotels.com/borovets/rila-hotel/",
+     "price": "≈ £1,940 for all 7, 3 nights half board in 3 Superior Twins (≈ £280 pp, ±20%). From published 2026/27 rates",
+     "availability": "Enquire now. School-break weekend, and the rate page says prices are \"NOT valid during national holidays\"",
+     "ski_in": "Ski-in/ski-out at the foot of the nursery slopes; Borosport meets outside. About 360 m to the gondola",
+     "facilities": "Large indoor pool and two hot tubs (free), sauna and steam room (extra), kids' club, nursery, ski kindergarten",
+     "rating": "9.0 Hotelscombined (1,435), 8.9 Kayak (1,608) (snippets); 8.6 bulgaria-hotels.com (52)",
+     "quote": {
+      "text": "superb facilities for a family retreat with kids",
+      "source": "Booking.com guest"
+     },
+     "lat": 42.26518,
+     "lng": 23.60709
+    },
+    {
+     "name": "Hotel Samokov",
+     "type": "hotel",
+     "tier": "value",
+     "url": "https://www.expedia.co.uk/Samokov-Hotels-Samokov.h2912772.Hotel-Information",
+     "price": "£416 pp for a 7-night B&B package from 9 Jan 2027. No 3-night rate found",
+     "availability": "Enquire",
+     "ski_in": "About 250 m to the gondola base",
+     "facilities": "Indoor pool, 10:00 to 19:00 (snippet)",
+     "rating": "7.7 Priceline (798) (snippet)",
+     "quote": {
+      "text": "dated though and could do with an upgrade",
+      "source": "Trip.com review, 2025, via search snippet"
+     },
+     "lat": 42.26645,
+     "lng": 23.60606
+    },
+    {
+     "name": "Ice Angels Hotel",
+     "type": "hotel",
+     "tier": "mid",
+     "url": "",
+     "price": "Not verified",
+     "availability": "Enquire. Confirm in writing that the pool is open",
+     "ski_in": "Between the chairlift and the drag lifts, about 140 m from Rila Hotel",
+     "facilities": "Listings say the sauna and indoor pool are \"currently not working\" (undated snippet)",
+     "rating": "9.0 Kayak (748), 8.8 Momondo (609), 8.6 Booking.com (snippets)",
+     "quote": null,
+     "lat": 42.26419,
+     "lng": 23.60608
+    },
+    {
+     "name": "Hotel Yastrebets Wellness & Spa",
+     "type": "hotel",
+     "tier": "mid",
+     "url": "https://booking.com/hotel/bg/yastrebets-wellness-spa.en-gb.html",
+     "price": "Not verified for our dates",
+     "availability": "Enquire. Not recommended for this group",
+     "ski_in": "Ski-in from the Yastrebets slope, but about 2 km from Rila Hotel and the ski schools, so the kids would need a daily shuttle",
+     "facilities": "Indoor pool and spa",
+     "rating": "8.8–9.1 Booking.com, 8.9 Kayak (680)",
+     "quote": {
+      "text": "rooms are looking a little tired in places",
+      "source": "Kayak review"
+     },
+     "lat": 42.25867,
+     "lng": 23.58428
+    }
+   ],
+   "reviews": [
+    {
+     "text": "Good for beginners and families",
+     "source": "Snow-Forecast reviews (recurring theme)",
+     "url": "https://www.snow-forecast.com/resorts/Borovets/reviews?page=6"
+    },
+    {
+     "text": "Apart from two very busy nursery runs the lower slopes are mainly Red or Black",
+     "source": "Snow-Forecast review",
+     "url": "https://www.snow-forecast.com/resorts/Borovets/reviews?page=6"
+    },
+    {
+     "text": "For beginners Borovets is a great resort... until February.",
+     "source": "Snow-Forecast review",
+     "url": "https://www.snow-forecast.com/resorts/Borovets/reviews?page=6"
+    },
+    {
+     "text": "Bad news is it's half term and blue slopes are very very crowded and chair lifts are chaos w long lines",
+     "source": "OnTheSnow review, undated, via search snippet",
+     "url": "https://www.onthesnow.co.uk/rila/borovets/ski-report-reviews"
+    },
+    {
+     "text": "Few challenges for advanced and expert skiers",
+     "source": "Ski Club GB, via search snippet",
+     "url": ""
+    },
+    {
+     "text": "Intermediate skiers will get bored after a few days",
+     "source": "Snow-Forecast review, via search snippet",
+     "url": ""
+    }
+   ],
+   "downsides": [
+    "Bulgaria's school break runs 30 Jan to 2 Feb 2027. Saturday to Monday will be crowded, and hotels may add a holiday surcharge.",
+    "Borosport does not state English anywhere. Get it confirmed in writing or book Snow Masters.",
+    "58 km of piste: the dads will be repeating runs within three days, and Markudjik depends on a gondola that shuts in wind.",
+    "Beyond the two busy nursery runs, the lower slopes are mostly red or black.",
+    "No catered chalets. UK operators sell 7-night packages, so 3 nights must be booked direct with the hotel.",
+    "The late Monday flights land around midnight."
+   ],
+   "kids_fun": [
+    "Rila Hotel's indoor pool and hot tubs after lessons.",
+    "Horse-drawn sleigh rides in the village (not verified).",
+    "Sapareva Banya hot-spring geyser and thermal pools, 45–60 min away (not verified)."
+   ],
+   "day_plan": [
+    {
+     "day": "Fri",
+     "plan": "Stansted and Málaga land 11:05 and 11:30 and share a car at 11:45; Luton arrivals follow at 13:25 in a second vehicle. Kids' first private in the afternoon in front of Rila Hotel. Dads ski hard: it is a school day and the quietest of the trip."
+    },
+    {
+     "day": "Sat",
+     "plan": "Dads on the first gondola, or use the Yastrebets Express to dodge the queue. Kids' 3-hour private on the Rila nursery slope, away from the gondola. Pool in the afternoon."
+    },
+    {
+     "day": "Sun",
+     "plan": "Same pattern on the busiest day. Kids' morning private, then pool or a quieter afternoon off the slopes."
+    },
+    {
+     "day": "Mon",
+     "plan": "Kids' last morning private. Dads ski until mid-afternoon. One minibus back to Sofia for the evening flights (Luton 18:00, Málaga 21:00, Stansted 22:00)."
+    }
+   ],
+   "places": [
+    {
+     "name": "Borovets centre",
+     "kind": "centre",
+     "lat": 42.26683,
+     "lng": 23.60743
+    },
+    {
+     "name": "Borosport meet point",
+     "kind": "school",
+     "lat": 42.26518,
+     "lng": 23.60709
+    },
+    {
+     "name": "Snow Masters",
+     "kind": "school",
+     "lat": 42.26582,
+     "lng": 23.6069
+    },
+    {
+     "name": "Rila nursery slopes",
+     "kind": "beginner",
+     "lat": 42.26518,
+     "lng": 23.60709
+    },
+    {
+     "name": "Gondola base",
+     "kind": "lift",
+     "lat": 42.26629,
+     "lng": 23.60299
+    },
+    {
+     "name": "Martinovi Baraki chair",
+     "kind": "lift",
+     "lat": 42.25881,
+     "lng": 23.60657
+    },
+    {
+     "name": "Sitnyakovo Express",
+     "kind": "lift",
+     "lat": 42.25597,
+     "lng": 23.60929
+    },
+    {
+     "name": "Yastrebets Express",
+     "kind": "lift",
+     "lat": 42.24983,
+     "lng": 23.58831
+    },
+    {
+     "name": "Rila Hotel",
+     "kind": "stay",
+     "lat": 42.26518,
+     "lng": 23.60709
+    },
+    {
+     "name": "Hotel Samokov",
+     "kind": "stay",
+     "lat": 42.26645,
+     "lng": 23.60606
+    },
+    {
+     "name": "Ice Angels Hotel",
+     "kind": "stay",
+     "lat": 42.26419,
+     "lng": 23.60608
+    },
+    {
+     "name": "Hotel Yastrebets",
+     "kind": "stay",
+     "lat": 42.25867,
+     "lng": 23.58428
+    }
+   ],
+   "unverified": "English-speaking instructors at Borosport, Rila Hotel availability and any holiday surcharge for 29 Jan to 1 Feb, child and single-adult supplements, minimum stay, lift pass prices after 14 Dec, snowmaking coverage and late-January depth, Ice Angels pool status, Hotel Samokov and Yastrebets 3-night rates, sleigh rides and Sapareva Banya on our dates, lift coordinates are line mid-points not base stations",
+   "dates_why": "Málaga to Sofia is direct only on Friday out and Monday back, so this one is 3 nights."
+  }
+ ],
+ "dropped": [
+  {
+   "name": "Folgaria / Alpe Cimbra",
+   "where": "Trentino, Italy · Rich's recommendation",
+   "reason": "Lovely for the kids and the cheapest in Italy, but there is no direct Málaga to Verona flight in winter (Volotea's route starts in June). It also has 647 m of vertical and 4 km of black runs, which three strong skiers would finish by lunchtime on day two, and a children's race event runs there 25 to 30 January."
+  },
+  {
+   "name": "Soldeu / Grandvalira",
+   "where": "Andorra",
+   "reason": "Strong resort with a slope-side spa hotel, but no airport is closer than about 3 hours by road. That costs half a ski day at each end of a 3 to 4 night trip."
+  },
+  {
+   "name": "Baqueira-Beret",
+   "where": "Catalan Pyrenees",
+   "reason": "Good snow and terrain, but the quickest transfer is about 2h30 from Toulouse, and Málaga has no Toulouse flight on these dates."
+  },
+  {
+   "name": "Lech / Oberlech",
+   "where": "Ski Arlberg, Austria",
+   "reason": "World-class and has a superb family hotel with a slide pool, but kids' beginner groups start only on Sunday or Monday, a private for four costs about €667 a day, and it is 2h12 from Memmingen. Warth gets you onto the same lift pass for less."
+  },
+  {
+   "name": "Flaine and Morzine",
+   "where": "French Alps via Geneva",
+   "reason": "Flaine has good snow but no short-stay catered chalet; Morzine is low (1,000 m) and its chalets are a bus ride from the lifts. Avoriaz and Les Gets do the same jobs better."
+  },
+  {
+   "name": "Pila, La Thuile, Cervinia",
+   "where": "Aosta Valley, Italy",
+   "reason": "All good, but the transfers from Turin run 1h45 to 2h and kids' groups don't start on our days. Sestriere is closer and has a village school that starts any day."
+  },
+  {
+   "name": "Ellmau, Saalbach, Zell am See, Laax",
+   "where": "Austria and Switzerland",
+   "reason": "No direct Málaga flight to Salzburg or Innsbruck, and Munich or Zurich cost about €450 return each from Málaga. Saalbach and Zell also fill up with Viennese families from Saturday 30 January."
+  },
+  {
+   "name": "Jasná, Bansko, Poiana Brașov, Białka",
+   "where": "Slovakia, Bulgaria, Romania, Poland",
+   "reason": "Jasná has the best skiing in the east but is 3 hours from the nearest airport both groups can reach. Bansko has gondola queues of 1 to 2.5 hours, Poiana has under 14 km of marked runs and Białka has no difficult runs."
+  }
+ ],
+ "next_steps": [
+  "Agree the date pattern with Rich: Thu 28 → Mon 1 (catered chalet in Avoriaz or Les Gets), Fri 29 → Mon 1 (Sestriere, Borovets) or Fri 29 → Tue 2 (Warth, or a hotel in Avoriaz).",
+  "Confirm the ages and levels of the other two kids, and the 8-year-olds' birth dates (some resorts let children born after 31 Oct 2018 ski free).",
+  "Phone SkiWeekends for a sole-use quote on Chalet Lauzes, Avoriaz, Thu 28 Jan for 4 nights, 3 adults and 4 children; ask if the empty 8th bed is charged and whether the shared transfer meets the 18:15 Málaga arrival.",
+  "Ask Shackleton Mountain Resort (Sestriere) and the Warther Hof / Hotel Jägeralpe (Warth) for family-room availability and a half-board price on our dates.",
+  "Book the kids' lessons as soon as the resort is chosen: a shared private for four is the only option that starts on a Thursday or Friday almost everywhere (Warth runs English groups daily).",
+  "Book flights once the resort is fixed. Low-cost fares rise fast for 5 seats together; rent skis in resort to avoid about €90 each in carriage."
+ ],
+ "method": "Researched 4 to 5 Dec 2026 by nine research passes across flights, the French Alps, Italy, Austria, Switzerland, the Pyrenees, Eastern Europe and the Memmingen area, with a second verification pass on the front-runners. Flight times and fares come from the airlines' own timetable and fare data on 4 Dec 2026 (one adult, one way, no bags) and will move. Lift passes come from official 2026/27 price lists. Accommodation and lesson prices are marked as verified only where a booking engine or official price list showed them; everything else is an estimate, and no room is held. Review quotes are real and linked where the source allowed it."
+}
